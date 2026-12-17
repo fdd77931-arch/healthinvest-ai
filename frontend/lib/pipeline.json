@@ -1,0 +1,2100 @@
+[
+  {
+    "id": "tirzepatide",
+    "name": "替尔泊肽 · Tirzepatide",
+    "aliases": [
+      "LY3298176",
+      "Mounjaro",
+      "Zepbound"
+    ],
+    "companyIds": [
+      "lilly"
+    ],
+    "mechanism": "GIP / GLP-1 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT04184622",
+      "title": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight",
+      "officialTitle": "Efficacy and Safety of Tirzepatide Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Are Overweight With Weight- Related Comorbidities: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-1)",
+      "status": "COMPLETED",
+      "statusDate": "2025-07-24",
+      "startDate": "2019-12-04",
+      "completionDate": "2022-04-01",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 2539,
+      "conditions": [
+        "Overweight",
+        "Obesity"
+      ],
+      "leadSponsor": "Eli Lilly and Company",
+      "url": "https://clinicaltrials.gov/study/NCT04184622",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "美国已用于 T2D 与体重管理；中国亦有上市布局。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04184622",
+        "url": "https://clinicaltrials.gov/study/NCT04184622"
+      },
+      {
+        "label": "FDA 药品数据库 · Mounjaro",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866"
+      },
+      {
+        "label": "FDA 药品数据库 · Zepbound",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806"
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "FDA 药品数据库 · Mounjaro",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866"
+      },
+      {
+        "label": "FDA 药品数据库 · Zepbound",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806"
+      }
+    ],
+    "lastUpdate": "2025-07-24",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "orforglipron",
+    "name": "Orforglipron",
+    "aliases": [
+      "LY3502970",
+      "Foundayo"
+    ],
+    "companyIds": [
+      "lilly"
+    ],
+    "mechanism": "口服非肽类 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT05869903",
+      "title": "A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities",
+      "officialTitle": "A Phase 3, Randomized, Double-Blind Study to Investigate the Efficacy and Safety of Once-Daily Oral Orforglipron Compared With Placebo in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities (ATTAIN-1)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusDate": "2026-08-14",
+      "startDate": "2023-06-05",
+      "completionDate": "2025-07-25",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 3127,
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Overweight or Obesity"
+      ],
+      "leadSponsor": "Eli Lilly and Company",
+      "url": "https://clinicaltrials.gov/study/NCT05869903",
+      "phaseLabel": "III期",
+      "statusLabel": "进行中 · 未招募"
+    },
+    "note": "FDA 于 2026-04-01 批准（商品名 Foundayo）用于肥胖/超重长期体重管理。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05869903",
+        "url": "https://clinicaltrials.gov/study/NCT05869903"
+      },
+      {
+        "label": "FDA · Foundayo 批准公告",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "FDA · Foundayo 批准公告",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+      }
+    ],
+    "lastUpdate": "2026-08-14",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "retatrutide",
+    "name": "Retatrutide",
+    "aliases": [
+      "LY3437943"
+    ],
+    "companyIds": [
+      "lilly"
+    ],
+    "mechanism": "GIP / GLP-1 / 胰高血糖素三重受体激动剂",
+    "mechanismClass": "三靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT05931367",
+      "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+      "officialTitle": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+      "status": "COMPLETED",
+      "statusDate": "2026-12-09",
+      "startDate": "2023-08-01",
+      "completionDate": "2025-11-14",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 445,
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Osteo Arthritis Knee"
+      ],
+      "leadSponsor": "Eli Lilly and Company",
+      "url": "https://clinicaltrials.gov/study/NCT05931367",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期肥胖试验已完成登记；尚未核对获批信息。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05931367",
+        "url": "https://clinicaltrials.gov/study/NCT05931367"
+      }
+    ],
+    "lastUpdate": "2026-12-09",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "eloralintide",
+    "name": "Eloralintide",
+    "aliases": [
+      "LY3841136"
+    ],
+    "companyIds": [
+      "lilly"
+    ],
+    "mechanism": "长效胰淀素受体激动剂",
+    "mechanismClass": "胰淀素相关",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07321886",
+      "title": "A Study of Eloralintide (LY3841136) in Participants With Obesity, or Overweight Without Type 2 Diabetes",
+      "officialTitle": "A Phase 3 Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy and Safety of Once Weekly Eloralintide in Adult Participants With Obesity or Overweight, Without Type 2 Diabetes",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-04",
+      "startDate": "2026-02-06",
+      "completionDate": "2028-03",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 2250,
+      "conditions": [
+        "Obesity",
+        "Overweight"
+      ],
+      "leadSponsor": "Eli Lilly and Company",
+      "url": "https://clinicaltrials.gov/study/NCT07321886",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "多项 III 期在肥胖及合并症人群中开展。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07321886",
+        "url": "https://clinicaltrials.gov/study/NCT07321886"
+      }
+    ],
+    "lastUpdate": "2026-12-04",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "semaglutide",
+    "name": "司美格鲁肽 · Semaglutide",
+    "aliases": [
+      "Ozempic",
+      "Wegovy",
+      "Rybelsus"
+    ],
+    "companyIds": [
+      "novo"
+    ],
+    "mechanism": "GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射 / 口服",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT03548935",
+      "title": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity",
+      "officialTitle": "Effect and Safety of Semaglutide 2.4 mg Once-weekly in Subjects With Overweight or Obesity",
+      "status": "COMPLETED",
+      "statusDate": "2021-11-19",
+      "startDate": "2018-06-04",
+      "completionDate": "2020-03-30",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1961,
+      "conditions": [
+        "Metabolism and Nutrition Disorder",
+        "Overweight or Obesity"
+      ],
+      "leadSponsor": "Novo Nordisk A/S",
+      "url": "https://clinicaltrials.gov/study/NCT03548935",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "多剂型、多适应症已获批；本库不按剂型拆分资产。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT03548935",
+        "url": "https://clinicaltrials.gov/study/NCT03548935"
+      },
+      {
+        "label": "DailyMed · semaglutide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=semaglutide"
+      }
+    ],
+    "lastUpdate": "2021-11-19",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "liraglutide",
+    "name": "利拉鲁肽 · Liraglutide",
+    "aliases": [
+      "Saxenda",
+      "Victoza"
+    ],
+    "companyIds": [
+      "novo"
+    ],
+    "mechanism": "GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT01272219",
+      "title": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: SCALE™ - Obesity and Pre-diabetes",
+      "officialTitle": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: A Randomised, Double-blind, Placebo Controlled, Parallel Group, Multi-centre, Multinational Trial With Stratification of Subject to Either 56 or 160 Weeks of Treatment Based on Pre-diabetes Status at Randomisation",
+      "status": "COMPLETED",
+      "statusDate": "2018-01-19",
+      "startDate": "2011-06-01",
+      "completionDate": "2013-03-18",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 3731,
+      "conditions": [
+        "Metabolism and Nutrition Disorder",
+        "Obesity"
+      ],
+      "leadSponsor": "Novo Nordisk A/S",
+      "url": "https://clinicaltrials.gov/study/NCT01272219",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "早期肠促胰素商业化资产，纳入历史对照。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT01272219",
+        "url": "https://clinicaltrials.gov/study/NCT01272219"
+      },
+      {
+        "label": "DailyMed · liraglutide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=liraglutide"
+      }
+    ],
+    "lastUpdate": "2018-01-19",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "cagrisema",
+    "name": "CagriSema",
+    "aliases": [
+      "cagrilintide + semaglutide"
+    ],
+    "companyIds": [
+      "novo"
+    ],
+    "mechanism": "长效胰淀素类似物 + GLP-1 受体激动剂复方",
+    "mechanismClass": "胰淀素相关",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06131437",
+      "title": "A Research Study to See How Well CagriSema Compared to Tirzepatide Helps People With Obesity Lose Weight",
+      "officialTitle": "Efficacy and Safety of Cagrilintide 2.4 mg s.c. in Combination With Semaglutide 2.4 mg s.c. (CagriSema s.c. 2.4 mg/2.4 mg) Once-weekly Compared to Tirzepatide 15 mg s.c. Once-weekly in Participants With Obesity",
+      "status": "COMPLETED",
+      "statusDate": "2026-12-11",
+      "startDate": "2023-11-27",
+      "completionDate": "2025-12-08",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 809,
+      "conditions": [
+        "Obesity"
+      ],
+      "leadSponsor": "Novo Nordisk A/S",
+      "url": "https://clinicaltrials.gov/study/NCT06131437",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "美国 NDA 于 2025-12 递交；截至 2026-11-15 公司公告仍称未获批。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06131437",
+        "url": "https://clinicaltrials.gov/study/NCT06131437"
+      },
+      {
+        "label": "Novo Nordisk · ObesityWeek 2026 公告",
+        "url": "https://novonordisk.mediaroom.com/2026-11-15-Novos-CagriSema-was-associated-with-25-mean-weight-loss-among-early-responders-in-a-post-hoc-analysis-of-REDEFINE-1-presented-at-ObesityWeek-R-2026"
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "Novo Nordisk · ObesityWeek 2026 公告",
+        "url": "https://novonordisk.mediaroom.com/2026-11-15-Novos-CagriSema-was-associated-with-25-mean-weight-loss-among-early-responders-in-a-post-hoc-analysis-of-REDEFINE-1-presented-at-ObesityWeek-R-2026"
+      }
+    ],
+    "lastUpdate": "2026-12-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "zenagamtide",
+    "name": "Zenagamtide",
+    "aliases": [
+      "amycretin"
+    ],
+    "companyIds": [
+      "novo"
+    ],
+    "mechanism": "GLP-1 与胰淀素受体共同激动",
+    "mechanismClass": "胰淀素相关",
+    "route": "口服 / 皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07931599",
+      "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+      "officialTitle": "Efficacy and Safety of Zenagamtide s.c. Once Weekly Compared to Semaglutide s.c. Once Weekly at Lower Dose Levels in Participants With Type 2 Diabetes Inadequately Controlled on Metformin, SGLT2i, or Both",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-15",
+      "startDate": "2026-11-10",
+      "completionDate": "2028-07-24",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1060,
+      "conditions": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "leadSponsor": "Novo Nordisk A/S",
+      "url": "https://clinicaltrials.gov/study/NCT07931599",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "新药物名 zenagamtide；原披露名 amycretin。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07931599",
+        "url": "https://clinicaltrials.gov/study/NCT07931599"
+      }
+    ],
+    "lastUpdate": "2026-12-15",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "maridebart",
+    "name": "Maridebart cafraglutide",
+    "aliases": [
+      "MariTide",
+      "AMG 133"
+    ],
+    "companyIds": [
+      "amgen"
+    ],
+    "mechanism": "GLP-1 受体激动剂 / GIP 受体拮抗剂",
+    "mechanismClass": "其他代谢机制",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06858878",
+      "title": "Efficacy and Safety of Maridebart Cafraglutide in Adult Participants With Type 2 Diabetes Mellitus Who Have Obesity or Are Overweight",
+      "officialTitle": "A Phase 3 Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy, Safety, and Tolerability of Maridebart Cafraglutide in Adult Participants With Type 2 Diabetes Mellitus Who Have Obesity or Are Overweight (MARITIME-2)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusDate": "2026-12-16",
+      "startDate": "2025-03-17",
+      "completionDate": "2027-01-21",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1105,
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM), Obesity, Overweight"
+      ],
+      "leadSponsor": "Amgen",
+      "url": "https://clinicaltrials.gov/study/NCT06858878",
+      "phaseLabel": "III期",
+      "statusLabel": "进行中 · 未招募"
+    },
+    "note": "抗体-多肽偶联机制，与常见 GIP 激动剂方向不同。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06858878",
+        "url": "https://clinicaltrials.gov/study/NCT06858878"
+      }
+    ],
+    "lastUpdate": "2026-12-16",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "berobenatide",
+    "name": "Berobenatide",
+    "aliases": [
+      "PF-08653944",
+      "MET-097"
+    ],
+    "companyIds": [
+      "pfizer"
+    ],
+    "mechanism": "超长效 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射（月度）",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07823608",
+      "title": "A Study to Learn About the Monthly Dosing Study Medicine Called Berobenatide in Adults With Breathing Problems During Sleep and Overweight or Obesity Who Use a Breathing Machine (PAP) (VESPER-OSA 1)",
+      "officialTitle": "A PHASE 3, RANDOMIZED, DOUBLE-BLIND, PLACEBO-CONTROLLED STUDY TO ASSESS THE EFFICACY AND SAFETY OF ONCE-MONTHLY BEROBENATIDE IN ADULTS WITH OBSTRUCTIVE SLEEP APNEA AND OVERWEIGHT OR OBESITY RECEIVING POSITIVE AIRWAY PRESSURE THERAPY (VESPER-OSA 1)",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-11",
+      "startDate": "2026-09-17",
+      "completionDate": "2028-04-30",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 258,
+      "conditions": [
+        "Apnea",
+        "Sleep Disorders",
+        "Overweight and/or Obesity"
+      ],
+      "leadSponsor": "Pfizer",
+      "url": "https://clinicaltrials.gov/study/NCT07823608",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "来自对 Metsera 的收购；III 期推进月度给药。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07823608",
+        "url": "https://clinicaltrials.gov/study/NCT07823608"
+      }
+    ],
+    "lastUpdate": "2026-12-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "elecoglipron",
+    "name": "Elecoglipron",
+    "aliases": [
+      "AZD5004"
+    ],
+    "companyIds": [
+      "astrazeneca"
+    ],
+    "mechanism": "口服非肽类 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07662044",
+      "title": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus",
+      "officialTitle": "A Randomized, Double-blind, Parallel-group Phase III Study to Evaluate the Efficacy, Safety, and Tolerability of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus (Eluminate-1)",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-11",
+      "startDate": "2026-07-06",
+      "completionDate": "2028-07-14",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 800,
+      "conditions": [
+        "Type 2 Diabetes Mellitus"
+      ],
+      "leadSponsor": "AstraZeneca",
+      "url": "https://clinicaltrials.gov/study/NCT07662044",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "III 期探索单药及联合方案。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07662044",
+        "url": "https://clinicaltrials.gov/study/NCT07662044"
+      }
+    ],
+    "lastUpdate": "2026-12-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "lenbelintide",
+    "name": "Lenbelintide",
+    "aliases": [
+      "AZD6234"
+    ],
+    "companyIds": [
+      "astrazeneca"
+    ],
+    "mechanism": "长效选择性胰淀素受体激动剂（SARA）",
+    "mechanismClass": "胰淀素相关",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07784725",
+      "title": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+      "officialTitle": "A Phase III Randomised, Double-Blind, Placebo-Controlled Multicentre Trial to Evaluate the Efficacy and Safety of AZD6234 in Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity Without Type 2 Diabetes Mellitus (SELENE 1)",
+      "status": "RECRUITING",
+      "statusDate": "2026-10-30",
+      "startDate": "2026-08-19",
+      "completionDate": "2028-08-11",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 2500,
+      "conditions": [
+        "Obesity or Overweight"
+      ],
+      "leadSponsor": "AstraZeneca",
+      "url": "https://clinicaltrials.gov/study/NCT07784725",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "III 期评估作为肠促胰素疗法辅助或单用。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07784725",
+        "url": "https://clinicaltrials.gov/study/NCT07784725"
+      }
+    ],
+    "lastUpdate": "2026-10-30",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "survodutide",
+    "name": "Survodutide",
+    "aliases": [
+      "BI 456906"
+    ],
+    "companyIds": [
+      "boehringer",
+      "zealand"
+    ],
+    "mechanism": "GLP-1 / 胰高血糖素双受体激动剂",
+    "mechanismClass": "GLP-1/GCG 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07850050",
+      "title": "SYNCHRONIZE®-HERA: A Study to Test Whether Survodutide Helps Women Who Are Living With Overweight or Obesity and Are Going Through or Have Finished Menopause, to Lose Weight",
+      "officialTitle": "A Multicentre, Randomised, Double-blind, Placebo-controlled 52-week, Phase IIIb Trial to Evaluate the Efficacy and Safety of Survodutide in Peri- and Post-menopausal Women With Overweight or Obesity (SYNCHRONIZE®-HERA)",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-15",
+      "startDate": "2026-12-10",
+      "completionDate": "2028-07-26",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 600,
+      "conditions": [
+        "Obesity"
+      ],
+      "leadSponsor": "Boehringer Ingelheim",
+      "url": "https://clinicaltrials.gov/study/NCT07850050",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "由勃林格殷格翰与 Zealand 共同开发；另有 MASH 等研究。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07850050",
+        "url": "https://clinicaltrials.gov/study/NCT07850050"
+      }
+    ],
+    "lastUpdate": "2026-12-15",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "enicepatide",
+    "name": "Enicepatide",
+    "aliases": [
+      "CT-388",
+      "RO7795068"
+    ],
+    "companyIds": [
+      "roche"
+    ],
+    "mechanism": "GIP / GLP-1 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07351058",
+      "title": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight and Type 2 Diabetes",
+      "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight and Type 2 Diabetes",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-08",
+      "startDate": "2026-03-23",
+      "completionDate": "2028-08-07",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1600,
+      "conditions": [
+        "Obesity or Overweight",
+        "Type 2 Diabetes Mellitus"
+      ],
+      "leadSponsor": "Hoffmann-La Roche",
+      "url": "https://clinicaltrials.gov/study/NCT07351058",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "罗氏收购 Carmot 后获得。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07351058",
+        "url": "https://clinicaltrials.gov/study/NCT07351058"
+      }
+    ],
+    "lastUpdate": "2026-12-08",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "tifeglipron",
+    "name": "Tifeglipron",
+    "aliases": [
+      "CT-996",
+      "RO7795081"
+    ],
+    "companyIds": [
+      "roche"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "II期",
+    "trial": {
+      "nct": "NCT07081958",
+      "title": "A Study Evaluating the Effect of Daily Oral Tifeglipron (RO7795081) in Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multi-Center, Phase II Study to Evaluate the Efficacy, Safety, and Tolerability of Once-Daily RO7795081 Administered for 38 Weeks to Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity",
+      "status": "COMPLETED",
+      "statusDate": "2026-11-12",
+      "startDate": "2025-07-29",
+      "completionDate": "2026-04-28",
+      "phaseList": [
+        "PHASE2"
+      ],
+      "enrollment": 352,
+      "conditions": [
+        "Obesity or Overweight"
+      ],
+      "leadSponsor": "Hoffmann-La Roche",
+      "url": "https://clinicaltrials.gov/study/NCT07081958",
+      "phaseLabel": "II期",
+      "statusLabel": "已完成"
+    },
+    "note": "II 期与安慰剂/司美格鲁肽对照。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07081958",
+        "url": "https://clinicaltrials.gov/study/NCT07081958"
+      }
+    ],
+    "lastUpdate": "2026-11-12",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "petrelintide",
+    "name": "Petrelintide",
+    "aliases": [
+      "ZP8396"
+    ],
+    "companyIds": [
+      "zealand",
+      "roche"
+    ],
+    "mechanism": "长效胰淀素类似物",
+    "mechanismClass": "胰淀素相关",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07843472",
+      "title": "A Phase III Study to Evaluate the Efficacy and Safety of Petrelintide in Participants With Overweight or Obesity and Established Cardiovascular Disease",
+      "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once Weekly Petrelintide Vs. Placebo in Participants With Overweight Or Obesity And Established Cardiovascular Disease",
+      "status": "RECRUITING",
+      "statusDate": "2026-12-14",
+      "startDate": "2026-09-30",
+      "completionDate": "2030-07-28",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 2500,
+      "conditions": [
+        "Obesity or Overweight",
+        "Cardiovascular Disease"
+      ],
+      "leadSponsor": "Hoffmann-La Roche",
+      "url": "https://clinicaltrials.gov/study/NCT07843472",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "2025 年罗氏与 Zealand 达成共同开发和商业化协议。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07843472",
+        "url": "https://clinicaltrials.gov/study/NCT07843472"
+      }
+    ],
+    "lastUpdate": "2026-12-14",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "olatorepatide",
+    "name": "奥莱泊肽 · Olatorepatide",
+    "aliases": [
+      "HS-20094"
+    ],
+    "companyIds": [
+      "hansoh",
+      "regeneron"
+    ],
+    "mechanism": "GIP / GLP-1 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07993414",
+      "title": "A Phase III Study Evaluating the Efficacy and Safety of HS-20094 Injection in Subjects With Obstructive Sleep Apnea (OSA) and Obesity",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of HS-20094 Injection in Subjects With Obstructive Sleep Apnea (OSA) and Obesity Not Receiving Positive Airway Pressure (PAP) Therapy",
+      "status": "NOT_YET_RECRUITING",
+      "statusDate": "2026-12-14",
+      "startDate": "2026-12-18",
+      "completionDate": "2028-08-08",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 140,
+      "conditions": [
+        "Obstructive Sleep Apnea (OSA)"
+      ],
+      "leadSponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT07993414",
+      "phaseLabel": "III期",
+      "statusLabel": "尚未招募"
+    },
+    "note": "翰森原研；Regeneron 在中国区外合作开发。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07993414",
+        "url": "https://clinicaltrials.gov/study/NCT07993414"
+      }
+    ],
+    "lastUpdate": "2026-12-14",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "mk4082",
+    "name": "MK-4082",
+    "aliases": [
+      "HS-10535"
+    ],
+    "companyIds": [
+      "merck",
+      "hansoh"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "I期",
+    "trial": {
+      "nct": "NCT07388667",
+      "title": "A Clinical Study of MK-4082 in Healthy Overweight Participants (MK-4082-002)",
+      "officialTitle": "A Multiple-Ascending Dose Study to Evaluate the Safety, Tolerability and Pharmacokinetics of MK-4082 in Healthy Overweight/Obese Participants",
+      "status": "COMPLETED",
+      "statusDate": "2026-09-23",
+      "startDate": "2026-03-04",
+      "completionDate": "2026-09-01",
+      "phaseList": [
+        "PHASE1"
+      ],
+      "enrollment": 122,
+      "conditions": [
+        "Healthy"
+      ],
+      "leadSponsor": "Merck Sharp & Dohme LLC",
+      "url": "https://clinicaltrials.gov/study/NCT07388667",
+      "phaseLabel": "I期",
+      "statusLabel": "已完成"
+    },
+    "note": "由翰森授权给默沙东；公开 I 期登记显示健康超重受试者研究。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07388667",
+        "url": "https://clinicaltrials.gov/study/NCT07388667"
+      }
+    ],
+    "lastUpdate": "2026-09-23",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "vk2735",
+    "name": "VK2735",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "viking"
+    ],
+    "mechanism": "GLP-1 / GIP 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射 / 口服",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07104383",
+      "title": "VK2735 for Weight Management Type 2 Diabetes Phase 3 (VANQUISH 2)",
+      "officialTitle": "A Phase 3 Randomized, Double-Blind, Placebo-Controlled, 78-Week Efficacy and Safety Study of VK2735 Administered Subcutaneously for Weight Management in Participants With Type 2 Diabetes Who Are Obese, or Overweight",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusDate": "2026-04-07",
+      "startDate": "2025-06-23",
+      "completionDate": "2027-07-01",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1100,
+      "conditions": [
+        "Weight Loss"
+      ],
+      "leadSponsor": "Viking Therapeutics, Inc.",
+      "url": "https://clinicaltrials.gov/study/NCT07104383",
+      "phaseLabel": "III期",
+      "statusLabel": "进行中 · 未招募"
+    },
+    "note": "皮下及口服剂型分别进入 III 期。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07104383",
+        "url": "https://clinicaltrials.gov/study/NCT07104383"
+      }
+    ],
+    "lastUpdate": "2026-04-07",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "aleniglipron",
+    "name": "Aleniglipron",
+    "aliases": [
+      "GSBR-1290"
+    ],
+    "companyIds": [
+      "structure"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07654374",
+      "title": "A Study of Aleniglipron in Adults With Obesity or Overweight and Type 2 Diabetes Mellitus (ACCOMPLISH-2)",
+      "officialTitle": "A Long-Term Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of Multiple Maintenance Doses of Oral Once Daily Aleniglipron for Chronic Weight Management in Adults With Obesity or Overweight and Type 2 Diabetes Mellitus (ACCOMPLISH-2)",
+      "status": "RECRUITING",
+      "statusDate": "2026-10-20",
+      "startDate": "2026-07-17",
+      "completionDate": "2028-09",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1100,
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management",
+        "Type2 Diabetes Mellitus"
+      ],
+      "leadSponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "url": "https://clinicaltrials.gov/study/NCT07654374",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "III 期入组肥胖/超重合并 T2D 人群。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07654374",
+        "url": "https://clinicaltrials.gov/study/NCT07654374"
+      }
+    ],
+    "lastUpdate": "2026-10-20",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "tern601",
+    "name": "TERN-601",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "terns",
+      "merck"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "II期",
+    "trial": {
+      "nct": "NCT06854952",
+      "title": "A Clinical Study to Evaluate the Efficacy, Safety, and Tolerability of TERN-601 in Adults With Overweight or Obesity",
+      "officialTitle": "A Phase 2 Study to Evaluate the Efficacy, Safety, and Tolerability of TERN-601 in Adults With Overweight or Obesity",
+      "status": "COMPLETED",
+      "statusDate": "2026-08-10",
+      "startDate": "2025-03-07",
+      "completionDate": "2025-08-19",
+      "phaseList": [
+        "PHASE2"
+      ],
+      "enrollment": 167,
+      "conditions": [
+        "Overweight or Obesity"
+      ],
+      "leadSponsor": "Terns, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+      "url": "https://clinicaltrials.gov/study/NCT06854952",
+      "phaseLabel": "II期",
+      "statusLabel": "已完成"
+    },
+    "note": "Terns 于 2026 年被默沙东收购；II 期已完成登记。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06854952",
+        "url": "https://clinicaltrials.gov/study/NCT06854952"
+      }
+    ],
+    "lastUpdate": "2026-08-10",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "lixisenatide",
+    "name": "利司那肽 · Lixisenatide",
+    "aliases": [
+      "Lyxumia",
+      "Adlyxin"
+    ],
+    "companyIds": [
+      "sanofi"
+    ],
+    "mechanism": "GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT00712673",
+      "title": "GLP-1 Receptor Agonist Lixisenatide (Morning or Evening) in Patients With Type 2 Diabetes for Glycemic Control and Safety Evaluation, on Top of Metformin",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter 24-week Study Followed by an Extension Assessing the Efficacy and Safety of AVE0010 on Top of Metformin in Patients With Type 2 Diabetes Not Adequately Controlled With Metformin",
+      "status": "COMPLETED",
+      "statusDate": "2016-12-15",
+      "startDate": "2008-06",
+      "completionDate": "2011-03",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 680,
+      "conditions": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "leadSponsor": "Sanofi",
+      "url": "https://clinicaltrials.gov/study/NCT00712673",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "较早获批的促胰岛素 GLP-1；纳入糖尿病存量治疗对照。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT00712673",
+        "url": "https://clinicaltrials.gov/study/NCT00712673"
+      },
+      {
+        "label": "DailyMed · lixisenatide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lixisenatide"
+      }
+    ],
+    "lastUpdate": "2016-12-15",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "mazdutide",
+    "name": "玛仕度肽 · Mazdutide",
+    "aliases": [
+      "IBI362",
+      "信尔美"
+    ],
+    "companyIds": [
+      "innovent"
+    ],
+    "mechanism": "GLP-1 / 胰高血糖素双受体激动剂",
+    "mechanismClass": "GLP-1/GCG 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT05607680",
+      "title": "A Study of IBI362 in Participants With Obesity or Overweight",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled Phase III Study Evaluating the Efficacy and Safety of IBI362 in Chinese Participants With Obesity or Overweight (GLORY-1)",
+      "status": "COMPLETED",
+      "statusDate": "2024-11-12",
+      "startDate": "2022-11-14",
+      "completionDate": "2023-08-21",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 610,
+      "conditions": [
+        "Obesity Or Overweight"
+      ],
+      "leadSponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT05607680",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "NMPA 于 2025-06-27 批准其用于肥胖/超重体重管理；亦已获批降糖。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05607680",
+        "url": "https://clinicaltrials.gov/study/NCT05607680"
+      },
+      {
+        "label": "NMPA · 玛仕度肽获批",
+        "url": "https://www.nmpa.gov.cn/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20250627145044169.html?type=pc&m="
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "NMPA · 玛仕度肽获批",
+        "url": "https://www.nmpa.gov.cn/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20250627145044169.html?type=pc&m="
+      }
+    ],
+    "lastUpdate": "2024-11-12",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "hrs9531",
+    "name": "瑞普泊肽 · HRS9531",
+    "aliases": [
+      "ribupatide",
+      "KAI-9531"
+    ],
+    "companyIds": [
+      "hengrui",
+      "kailera"
+    ],
+    "mechanism": "GIP / GLP-1 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射（片剂在研）",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06396429",
+      "title": "To Compare the Efficacy and Safety of HRS9531 and Placebo in Subjects With Overweight or Obese",
+      "officialTitle": "Efficacy and Safety of HRS9531 in Overweight or Obese Participants: A Multicenter, Randomized, Double-blind, Placebo-controlled Trial",
+      "status": "COMPLETED",
+      "statusDate": "2025-07-11",
+      "startDate": "2024-05-13",
+      "completionDate": "2025-07-07",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 567,
+      "conditions": [
+        "Overweight or Obesity"
+      ],
+      "leadSponsor": "Fujian Shengdi Pharmaceutical Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT06396429",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "减重 NDA 于 2025-09 获受理，T2D NDA 于 2026-09 获受理，尚在审评。大中华区外权益由 Kailera 开发。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06396429",
+        "url": "https://clinicaltrials.gov/study/NCT06396429"
+      },
+      {
+        "label": "恒瑞医药 · T2D 上市申请获受理",
+        "url": "https://www.hengrui.com/media/detail-1031.html"
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "恒瑞医药 · T2D 上市申请获受理",
+        "url": "https://www.hengrui.com/media/detail-1031.html"
+      }
+    ],
+    "lastUpdate": "2025-07-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "hrs7535",
+    "name": "HRS-7535",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "hengrui"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06904105",
+      "title": "A Trial of HRS-7535 Tablets in Subjects With Overweight or Obesity",
+      "officialTitle": "A Phase 3 Clinical Study to Evaluate the Efficacy and Safety of HRS-7535 Tablets in Subjects With Overweight or Obesity",
+      "status": "COMPLETED",
+      "statusDate": "2026-07-27",
+      "startDate": "2025-04-10",
+      "completionDate": "2026-04-17",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 556,
+      "conditions": [
+        "Overweight",
+        "Obesity"
+      ],
+      "leadSponsor": "Shandong Suncadia Medicine Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT06904105",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期肥胖试验已完成登记；多项合并症研究推进。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06904105",
+        "url": "https://clinicaltrials.gov/study/NCT06904105"
+      }
+    ],
+    "lastUpdate": "2026-07-27",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "hdm1005",
+    "name": "HDM1005",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "huadong"
+    ],
+    "mechanism": "长效 GLP-1 / GIP 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07794397",
+      "title": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of HDM1005 Injection in Subjects With Obstructive Sleep Apnea (OSA) and Obesity Receiving Positive Airway Pressure (PAP) Therapy",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of HDM1005 Injection in Subjects With Obstructive Sleep Apnea (OSA) and Obesity Receiving Positive Airway Pressure (PAP) Therapy",
+      "status": "NOT_YET_RECRUITING",
+      "statusDate": "2026-08-31",
+      "startDate": "2026-09",
+      "completionDate": "2028-09",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 200,
+      "conditions": [
+        "Obstructive Sleep Apnea (OSA) and Obesity"
+      ],
+      "leadSponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT07794397",
+      "phaseLabel": "III期",
+      "statusLabel": "尚未招募"
+    },
+    "note": "多项 III 期于 2026 年登记，尚未开始招募。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07794397",
+        "url": "https://clinicaltrials.gov/study/NCT07794397"
+      }
+    ],
+    "lastUpdate": "2026-08-31",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "hdm1002",
+    "name": "HDM1002",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "huadong"
+    ],
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07193459",
+      "title": "Study to Evaluate HDM1002 Tablets in Adults With Type 2 Diabetes Mellitus",
+      "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of HDM1002 Tablets in Subjects With Type 2 Diabetes Mellitus Inadequately Controlled With Diet and Exercise Only",
+      "status": "RECRUITING",
+      "statusDate": "2025-09-25",
+      "startDate": "2025-08-12",
+      "completionDate": "2026-10-10",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 360,
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "leadSponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT07193459",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "III 期 T2D 研究招募中。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07193459",
+        "url": "https://clinicaltrials.gov/study/NCT07193459"
+      }
+    ],
+    "lastUpdate": "2025-09-25",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "gzr18",
+    "name": "GZR18",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "ganlee"
+    ],
+    "mechanism": "长效 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06728124",
+      "title": "A Phase III Clinical Study to Evaluate the Efficacy and Safety of GZR18 Injection in Adult Obese/Overweight Subjects",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Parallel, Placebo-Controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of GZR18 Injection in Adult Obese/Overweight Subjects",
+      "status": "COMPLETED",
+      "statusDate": "2026-11-12",
+      "startDate": "2024-12-30",
+      "completionDate": "2026-03-26",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 640,
+      "conditions": [
+        "Obesity/Overweight"
+      ],
+      "leadSponsor": "Gan & Lee Pharmaceuticals.",
+      "url": "https://clinicaltrials.gov/study/NCT06728124",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期肥胖试验已完成登记；亦有头对头司美格鲁肽研究。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06728124",
+        "url": "https://clinicaltrials.gov/study/NCT06728124"
+      }
+    ],
+    "lastUpdate": "2026-11-12",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "bgm0504",
+    "name": "BGM0504",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "borui"
+    ],
+    "mechanism": "GIP / GLP-1 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06716216",
+      "title": "A Study of BGM0504 in Participants With Type 2 Diabetes",
+      "officialTitle": "A Phase 3, Randomized, Open-Label Trial Comparing Efficacy and Safety of BGM0504 Versus Semaglutide Once Weekly as Add-on Therapy to Metformin and/or Sulfonylureas in Patients With Type 2 Diabetes",
+      "status": "COMPLETED",
+      "statusDate": "2026-11-13",
+      "startDate": "2025-01-13",
+      "completionDate": "2026-08-25",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 553,
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "leadSponsor": "BrightGene Bio-Medical Technology Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT06716216",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期 T2D 试验完成；减重 NDA 于 2026-06 获受理，尚待批准。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06716216",
+        "url": "https://clinicaltrials.gov/study/NCT06716216"
+      }
+    ],
+    "lastUpdate": "2026-11-13",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "ray1225",
+    "name": "RAY1225",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "rayvent"
+    ],
+    "mechanism": "长效 GLP-1 / GIP 双受体激动剂",
+    "mechanismClass": "GIP/GLP-1 双靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06893016",
+      "title": "Evaluation of RAY1225 in Adult Participants Who Have Obesity or Are Overweight",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled Phase 3 Study Evaluating the Safety, Tolerability, and Efficacy of RAY1225 in Participants Who Have Obesity or Are Overweight",
+      "status": "COMPLETED",
+      "statusDate": "2026-12-11",
+      "startDate": "2025-06-19",
+      "completionDate": "2026-08-15",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 641,
+      "conditions": [
+        "Obesity"
+      ],
+      "leadSponsor": "Guangdong Raynovent Biotech Co., Ltd",
+      "url": "https://clinicaltrials.gov/study/NCT06893016",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期减重试验已完成登记。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06893016",
+        "url": "https://clinicaltrials.gov/study/NCT06893016"
+      }
+    ],
+    "lastUpdate": "2026-12-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "ubt251",
+    "name": "UBT251",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "united",
+      "novo"
+    ],
+    "mechanism": "GLP-1 / GIP / 胰高血糖素三重受体激动剂",
+    "mechanismClass": "三靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "II期",
+    "trial": {
+      "nct": "NCT07177469",
+      "title": "UBT251 Injection Phase II Study (Overweight or Obesity)",
+      "officialTitle": "A Phase II Study to Evaluate the Efficacy and Safety of UBT251 Injection in Overweight/Obese Patients",
+      "status": "COMPLETED",
+      "statusDate": "2026-11-05",
+      "startDate": "2025-03-14",
+      "completionDate": "2025-10-22",
+      "phaseList": [
+        "PHASE2"
+      ],
+      "enrollment": 205,
+      "conditions": [
+        "Obesity &Amp; Overweight"
+      ],
+      "leadSponsor": "The United Bio-Technology (Hengqin) Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT07177469",
+      "phaseLabel": "II期",
+      "statusLabel": "已完成"
+    },
+    "note": "联邦制药原研；诺和诺德负责大中华区外开发，III 期尚未开始。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07177469",
+        "url": "https://clinicaltrials.gov/study/NCT07177469"
+      }
+    ],
+    "lastUpdate": "2026-11-05",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "tg103",
+    "name": "TG103",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "cspc"
+    ],
+    "mechanism": "GLP-1-Fc 融合蛋白",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT05997576",
+      "title": "A Study of TG103 Injection in Non-diabetic Overweight or Obesity",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled Phase 3 Study of TG103 Injection in the Management of Non-diabetic Overweight or Obesity",
+      "status": "COMPLETED",
+      "statusDate": "2025-08-11",
+      "startDate": "2023-11-22",
+      "completionDate": "2025-02-17",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 675,
+      "conditions": [
+        "Overweight or Obesity"
+      ],
+      "leadSponsor": "CSPC Baike (Shandong) Biopharmaceutical Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT05997576",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期肥胖试验完成；减重 NDA 于 2025-10 获受理，尚待批准。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05997576",
+        "url": "https://clinicaltrials.gov/study/NCT05997576"
+      }
+    ],
+    "lastUpdate": "2025-08-11",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "asc30",
+    "name": "ASC30",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "ascletis"
+    ],
+    "mechanism": "口服非肽类 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07743450",
+      "title": "A Study of Once-daily Oral ASC30 to Evaluate the Efficacy and Safety in Adult Participants With Obesity or Overweight With Type 2 Diabetes",
+      "officialTitle": "A Phase III, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Once-Daily Oral ASC30 in Adult Participants With Obesity or Overweight With Type 2 Diabetes Mellitus (AURORA-2)",
+      "status": "RECRUITING",
+      "statusDate": "2026-09-16",
+      "startDate": "2026-08-28",
+      "completionDate": "2028-07",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 1560,
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management",
+        "Type 2 Diabetes Mellitus"
+      ],
+      "leadSponsor": "Ascletis Pharma (China) Co., Limited",
+      "url": "https://clinicaltrials.gov/study/NCT07743450",
+      "phaseLabel": "III期",
+      "statusLabel": "招募中"
+    },
+    "note": "口服片剂进入 III 期；另有注射剂型早期研究。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07743450",
+        "url": "https://clinicaltrials.gov/study/NCT07743450"
+      }
+    ],
+    "lastUpdate": "2026-09-16",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "lae102",
+    "name": "LAE102",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "laekna"
+    ],
+    "mechanism": "ActRIIA 单克隆抗体",
+    "mechanismClass": "其他代谢机制",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重（肌肉保留）"
+    ],
+    "stage": "II期",
+    "trial": {
+      "nct": "NCT07671391",
+      "title": "A Randomized, Double-blind, Placebo-controlled Study Evaluating the Effect of LAE102 Injection in Combination With Tirzepatide on Body in Obese Participants",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study Evaluating the Effect of LAE102 Injection in Combination With Tirzepatide on Body Composition in Obese Participants",
+      "status": "NOT_YET_RECRUITING",
+      "statusDate": "2026-06-26",
+      "startDate": "2026-08",
+      "completionDate": "2027-07",
+      "phaseList": [
+        "PHASE2"
+      ],
+      "enrollment": 60,
+      "conditions": [
+        "Obesity Adult Onset"
+      ],
+      "leadSponsor": "Shanghai Zhongshan Hospital",
+      "url": "https://clinicaltrials.gov/study/NCT07671391",
+      "phaseLabel": "II期",
+      "statusLabel": "尚未招募"
+    },
+    "note": "非 GLP-1：探索与肠促胰素联用的肌肉保留策略。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07671391",
+        "url": "https://clinicaltrials.gov/study/NCT07671391"
+      }
+    ],
+    "lastUpdate": "2026-06-26",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "xw003",
+    "name": "埃诺格鲁肽 · Ecnoglutide",
+    "aliases": [
+      "XW003"
+    ],
+    "companyIds": [
+      "sciwind"
+    ],
+    "mechanism": "长效 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重",
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT05813795",
+      "title": "A Phase 3 Study to Evaluate the Efficacy of XW003 in Adults With Overweight or Obesity",
+      "officialTitle": "A Phase 3, Multi-center, Randomized, Double-Blind and Placebo-controlled Study to Evaluate the Efficacy and Safety of XW003 in Adults With Overweight or Obesity (SLIMMER)",
+      "status": "COMPLETED",
+      "statusDate": "2025-04-30",
+      "startDate": "2023-04-05",
+      "completionDate": "2024-06-20",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 664,
+      "conditions": [
+        "Weight Management"
+      ],
+      "leadSponsor": "Hangzhou Sciwind Biosciences Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT05813795",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "NMPA 2026-03-03 批准（S20260013/S20260014）；公司披露覆盖 T2D 和肥胖。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05813795",
+        "url": "https://clinicaltrials.gov/study/NCT05813795"
+      },
+      {
+        "label": "NMPA · 批准证明文件送达信息",
+        "url": "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260306153250121.html?type=pc&m="
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "NMPA · 批准证明文件送达信息",
+        "url": "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260306153250121.html?type=pc&m="
+      }
+    ],
+    "lastUpdate": "2025-04-30",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "pb119",
+    "name": "PB-119",
+    "aliases": [
+      "visepeginated injection"
+    ],
+    "companyIds": [
+      "pegbio"
+    ],
+    "mechanism": "聚乙二醇修饰 exenatide 长效 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT04504396",
+      "title": "Safety and Efficacy of PB-119 in Subjects With Type 2 Diabetes and Not Well-controlled by Metformin Monotherapy",
+      "officialTitle": "A Multicenter, Randomized, Double-blinded, Placebo-controlled Trial Comparing the Efficacy and Safety of PB-119 in Combination With Metformin in Subjects With Type 2 Diabetes Mellitus Inadequately Controlled on Metformin Alone",
+      "status": "COMPLETED",
+      "statusDate": "2023-07-28",
+      "startDate": "2020-06-23",
+      "completionDate": "2022-09-15",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 620,
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "leadSponsor": "PegBio Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT04504396",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "NMPA 2025-11 批准；派格生物 2025 年报披露。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04504396",
+        "url": "https://clinicaltrials.gov/study/NCT04504396"
+      }
+    ],
+    "lastUpdate": "2023-07-28",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "efsubaglutide",
+    "name": "依苏帕格鲁肽α",
+    "aliases": [
+      "efsubaglutide alfa",
+      "YN101",
+      "怡诺轻"
+    ],
+    "companyIds": [
+      "innogen"
+    ],
+    "mechanism": "长效 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射",
+    "areas": [
+      "2型糖尿病",
+      "肥胖/超重"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT06921486",
+      "title": "The Efficacy and Safety of Efsubaglutide Alfa Injection in Overweight and Obese Subjects (ENLIGHT)",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled Phase IIb/III Clinical Trial to Evaluate the Efficacy and Safety of Efsubaglutide Alfa Injection in Overweight and Obese Subjects",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusDate": "2026-01-30",
+      "startDate": "2025-03-31",
+      "completionDate": "2026-08-31",
+      "phaseList": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollment": 1003,
+      "conditions": [
+        "Obesity and Overweight"
+      ],
+      "leadSponsor": "Shanghai Yinnuo Pharmaceutical Technology Co., Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT06921486",
+      "phaseLabel": "II期 / III期",
+      "statusLabel": "进行中 · 未招募"
+    },
+    "note": "2025 年获 NMPA 批准用于 T2D，2026 年新增 Q2W 给药方案；肥胖适应症 III 期进行中。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06921486",
+        "url": "https://clinicaltrials.gov/study/NCT06921486"
+      },
+      {
+        "label": "银诺医药 · Q2W 给药方案获批",
+        "url": "https://innogenpharm.com/zh/news/4567901"
+      }
+    ],
+    "extraSources": [
+      {
+        "label": "银诺医药 · Q2W 给药方案获批",
+        "url": "https://innogenpharm.com/zh/news/4567901"
+      }
+    ],
+    "lastUpdate": "2026-01-30",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "vct220",
+    "name": "VCT220",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "vincentage"
+    ],
+    "mechanism": "口服非肽类 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "口服",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT06939296",
+      "title": "A Research Study of VCT220 in Adult Chinese Participants With Obesity",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of VCT220 Tablets in Overweight or Obese Participants",
+      "status": "COMPLETED",
+      "statusDate": "2026-09-16",
+      "startDate": "2024-12-24",
+      "completionDate": "2025-11-25",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 840,
+      "conditions": [
+        "Obesity",
+        "Overweight"
+      ],
+      "leadSponsor": "Vincentage Pharma Co., Ltd",
+      "url": "https://clinicaltrials.gov/study/NCT06939296",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "III 期关键试验已完成登记；公司公布积极顶线结果。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06939296",
+        "url": "https://clinicaltrials.gov/study/NCT06939296"
+      }
+    ],
+    "lastUpdate": "2026-09-16",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "mwn109",
+    "name": "MWN109",
+    "aliases": [
+      "—"
+    ],
+    "companyIds": [
+      "minwei"
+    ],
+    "mechanism": "GLP-1 / GIP / 胰高血糖素三重受体激动剂",
+    "mechanismClass": "三靶点",
+    "route": "皮下注射",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07778693",
+      "title": "Phase 3 Study of MWN109 Injection in Participants With Overweight or Obesity",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of MWN109 Injection in Non-Diabetic Participants With Overweight or Obesity",
+      "status": "NOT_YET_RECRUITING",
+      "statusDate": "2026-08-21",
+      "startDate": "2026-09-01",
+      "completionDate": "2027-09",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 760,
+      "conditions": [
+        "Overweight , Obesity"
+      ],
+      "leadSponsor": "Shanghai Minwei Biotechnology Co., Ltd",
+      "url": "https://clinicaltrials.gov/study/NCT07778693",
+      "phaseLabel": "III期",
+      "statusLabel": "尚未招募"
+    },
+    "note": "III 期尚未开始招募；上海民为生物为乐普医疗子公司。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07778693",
+        "url": "https://clinicaltrials.gov/study/NCT07778693"
+      }
+    ],
+    "lastUpdate": "2026-08-21",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "zovaglutide",
+    "name": "Zovaglutide",
+    "aliases": [
+      "ZT002"
+    ],
+    "companyIds": [
+      "qlbiopharm"
+    ],
+    "mechanism": "每月一次 GLP-1 受体激动剂",
+    "mechanismClass": "GLP-1 单靶点",
+    "route": "皮下注射（月度）",
+    "areas": [
+      "肥胖/超重"
+    ],
+    "stage": "III期",
+    "trial": {
+      "nct": "NCT07230119",
+      "title": "A Study of Zovaglutide in Subjects With Overweight or Obesity (HORIZON-1)",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Phase 3 Study to Evaluate the Efficacy and Safety of Zovaglutide in Adults With Overweight or Obesity.",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusDate": "2026-08-03",
+      "startDate": "2026-01-16",
+      "completionDate": "2027-05-29",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 755,
+      "conditions": [
+        "Overweight , Obesity"
+      ],
+      "leadSponsor": "Beijing QL Biopharmaceutical Co.,Ltd",
+      "url": "https://clinicaltrials.gov/study/NCT07230119",
+      "phaseLabel": "III期",
+      "statusLabel": "进行中 · 未招募"
+    },
+    "note": "III 期 HORIZON-1 进行中；长效给药频次是主要差异化。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07230119",
+        "url": "https://clinicaltrials.gov/study/NCT07230119"
+      }
+    ],
+    "lastUpdate": "2026-08-03",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "dorzagliatin",
+    "name": "多格列艾汀 · Dorzagliatin",
+    "aliases": [
+      "HMS5552",
+      "华堂宁"
+    ],
+    "companyIds": [
+      "huamedicine"
+    ],
+    "mechanism": "葡萄糖激酶激活剂",
+    "mechanismClass": "其他代谢机制",
+    "route": "口服",
+    "areas": [
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT03141073",
+      "title": "Long-term Efficacy and Safety of HMS5552 add-on to Metformin in T2DM Subjects",
+      "officialTitle": "A 24-week Multi-center, Randomized, Double-blind, Placebo-controlled, Phase III Study to Evaluate the Efficacy and Safety of HMS5552 add-on to Metformin With Additional 28-week Open-label Treatment to Evaluate the Safety in T2DM Subjects",
+      "status": "COMPLETED",
+      "statusDate": "2021-08-26",
+      "startDate": "2017-10-15",
+      "completionDate": "2021-02-28",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 767,
+      "conditions": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "leadSponsor": "Hua Medicine Limited",
+      "url": "https://clinicaltrials.gov/study/NCT03141073",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "已在中国获批 T2D；用于呈现 GLP-1 之外的口服降糖机制。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT03141073",
+        "url": "https://clinicaltrials.gov/study/NCT03141073"
+      },
+      {
+        "label": "华领医药官网",
+        "url": "https://www.huamedicine.com/"
+      }
+    ],
+    "lastUpdate": "2021-08-26",
+    "asOf": "2026-12-17"
+  },
+  {
+    "id": "chiglitazar",
+    "name": "西格列他钠 · Chiglitazar",
+    "aliases": [
+      "双洛平"
+    ],
+    "companyIds": [
+      "chipscreen"
+    ],
+    "mechanism": "PPAR 泛激动剂",
+    "mechanismClass": "其他代谢机制",
+    "route": "口服",
+    "areas": [
+      "2型糖尿病"
+    ],
+    "stage": "已上市",
+    "trial": {
+      "nct": "NCT04807348",
+      "title": "Chiglitazar Added to Metformin for Type 2 Diabetes",
+      "officialTitle": "A Randomised Double-blind Placebo Parallel Controlled Phase Ⅲ Clinical Study to Evaluate the Efficacy and Safety of Chiglitazar Added to Metformin in Patients With Type 2 Diabetes Inadequately Controlled With Metformin Monotherapy (RECAM)",
+      "status": "COMPLETED",
+      "statusDate": "2024-07-15",
+      "startDate": "2021-07-06",
+      "completionDate": "2023-02-10",
+      "phaseList": [
+        "PHASE3"
+      ],
+      "enrollment": 533,
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "leadSponsor": "Chipscreen Biosciences, Ltd.",
+      "url": "https://clinicaltrials.gov/study/NCT04807348",
+      "phaseLabel": "III期",
+      "statusLabel": "已完成"
+    },
+    "note": "已在中国获批 T2D；用于呈现非 GLP-1 的糖尿病治疗机制。",
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04807348",
+        "url": "https://clinicaltrials.gov/study/NCT04807348"
+      },
+      {
+        "label": "微芯生物官网",
+        "url": "https://www.chipscreen.com/"
+      }
+    ],
+    "lastUpdate": "2024-07-15",
+    "asOf": "2026-12-17"
+  }
+]

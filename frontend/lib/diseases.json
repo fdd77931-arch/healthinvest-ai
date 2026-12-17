@@ -1,0 +1,55 @@
+[
+  {
+    "id": "obesity",
+    "name": "肥胖症 · 美国成人",
+    "group": "疾病研究",
+    "sub": "NCHS / NHANES · CDC Data Brief 508",
+    "period": "2021.08–2023.08",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+    "stats": [
+      {
+        "label": "20 岁及以上",
+        "value": "40.3%",
+        "note": "粗率"
+      },
+      {
+        "label": "20–39 岁",
+        "value": "35.5%"
+      },
+      {
+        "label": "40–59 岁",
+        "value": "46.4%"
+      },
+      {
+        "label": "60 岁及以上",
+        "value": "38.9%"
+      }
+    ],
+    "notes": [
+      "口径：美国 NHANES 实测 BMI ≥30 的成人肥胖粗患病率。",
+      "患病率不能直接折算为用药人数、治疗率或市场规模。"
+    ]
+  },
+  {
+    "id": "diabetes",
+    "name": "糖尿病 · 美国人群",
+    "group": "疾病研究",
+    "sub": "CDC · National Diabetes Statistics Report",
+    "period": "2023 年估计",
+    "url": "https://www.cdc.gov/diabetes/php/data-research/index.html",
+    "stats": [
+      {
+        "label": "糖尿病总人数",
+        "value": "4,010 万"
+      },
+      {
+        "label": "占美国总人口",
+        "value": "12.0%"
+      }
+    ],
+    "notes": [
+      "口径：已诊断与未诊断糖尿病合计，包括 1 型、2 型等；不是 2 型糖尿病单独患病数。",
+      "CDC 页面在 2026-11-02 更新；该统计来自页面最新摘要。"
+    ]
+  }
+]

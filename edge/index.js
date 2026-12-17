@@ -17,7 +17,6 @@ export class DailyQuota extends DurableObject {
   }
 }
 import records from '../frontend/lib/records.json'
-import companies from '../frontend/lib/financials.json'
 import papers from '../frontend/public/publications.json'
 const origin='https://fdd77931-arch.github.io'
 const cors={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Headers':'Content-Type','Access-Control-Allow-Methods':'POST, OPTIONS','Cache-Control':'no-store'}
@@ -29,9 +28,9 @@ export default {async fetch(request,env){
  let body;try{body=await request.json()}catch{return send({detail:'输入无效'},400)}
  const {ids,question,provider}=body||{}
  if(!Array.isArray(ids)||!ids.length||ids.length>12||typeof question!=='string'||!question.trim()||question.length>1500||!['bailian','deepseek'].includes(provider))return send({detail:'请检查问题与来源'},400)
- const all=[...records.map(r=>({...r,annual:companies[r.id]})),...papers.map(p=>({...p,id:'PMID '+p.pmid,url:'https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/'}))]
+ const all=[...records,...papers.map(p=>({...p,id:'PMID '+p.pmid,url:'https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/'}))]
  const sources=all.filter(s=>ids.includes(s.id))
- if(!sources.length)return send({detail:'请选择可用来源'},400)
+ if(sources.length!==new Set(ids).size)return send({detail:'部分来源未找到，请刷新页面'},400)
  const day=new Date().toISOString().slice(0,10)
  if(!await env.QUOTA.getByName('public-demo').reserve(day,100))return send({detail:'今日演示额度已用完'},429)
  const isQwen=provider==='bailian',model=isQwen?'qwen-plus':'deepseek-flash'

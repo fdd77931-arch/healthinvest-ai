@@ -1,83 +1,2182 @@
 [
   {
-    "id": "NHANES",
-    "title": "肥胖症 · 美国成年人口",
-    "group": "疾病研究",
-    "sub": "CDC / NCHS · Obesity",
-    "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
-    "period": "2021.08 – 2023.08",
+    "id": "company:lilly",
+    "title": "礼来 · Eli Lilly and Company",
+    "group": "企业样本",
+    "sub": "LLY · 海外 · 跨国药企",
+    "url": "https://www.lilly.com/",
+    "period": "2026-12-17",
     "fields": {
+      "证券代码": "LLY",
+      "上市地": "NYSE · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "替尔泊肽与口服 orforglipron 已在美国获批用于体重管理；在研覆盖 retatrutide、eloralintide。",
+      "关联管线记录": "4",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "礼来 官网",
+        "url": "https://www.lilly.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:novo",
+    "title": "诺和诺德 · Novo Nordisk A/S",
+    "group": "企业样本",
+    "sub": "NVO · NOVO B · 海外 · 跨国药企",
+    "url": "https://www.novonordisk.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "NVO · NOVO B",
+      "上市地": "NYSE · Nasdaq Copenhagen",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "司美格鲁肽、利拉鲁肽已上市；CagriSema 与 zenagamtide 处于 III 期。",
+      "关联管线记录": "5",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "诺和诺德 官网",
+        "url": "https://www.novonordisk.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:amgen",
+    "title": "安进 · Amgen Inc.",
+    "group": "企业样本",
+    "sub": "AMGN · 海外 · 跨国药企",
+    "url": "https://www.amgen.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "AMGN",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "maridebart cafraglutide（MariTide）进入 III 期，采用 GIP 受体拮抗机制。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "安进 官网",
+        "url": "https://www.amgen.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:pfizer",
+    "title": "辉瑞 · Pfizer Inc.",
+    "group": "企业样本",
+    "sub": "PFE · 海外 · 跨国药企",
+    "url": "https://www.pfizer.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "PFE",
+      "上市地": "NYSE · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "收购 Metsera 后获得月度 GLP-1 候选 berobenatide，已进入 III 期。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "辉瑞 官网",
+        "url": "https://www.pfizer.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:astrazeneca",
+    "title": "阿斯利康 · AstraZeneca PLC",
+    "group": "企业样本",
+    "sub": "AZN · 海外 · 跨国药企",
+    "url": "https://www.astrazeneca.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "AZN",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "口服 GLP-1 elecoglipron 与胰淀素候选 lenbelintide 等处于 III 期。",
+      "关联管线记录": "2",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "阿斯利康 官网",
+        "url": "https://www.astrazeneca.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:boehringer",
+    "title": "勃林格殷格翰 · Boehringer Ingelheim",
+    "group": "企业样本",
+    "sub": "— · 海外 · 跨国药企",
+    "url": "https://www.boehringer-ingelheim.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "—",
+      "上市地": "非上市",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "survodutide（GLP-1/GCG）处于 III 期；为非上市企业，暂无标准化财务序列。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "勃林格殷格翰 官网",
+        "url": "https://www.boehringer-ingelheim.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:roche",
+    "title": "罗氏 · Roche Holding AG",
+    "group": "企业样本",
+    "sub": "ROG.SW · 海外 · 跨国药企",
+    "url": "https://www.roche.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "ROG.SW",
+      "上市地": "SIX · 瑞士",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "收购 Carmot 并合作 Zealand，获得/推进 enicepatide、tifeglipron 与 petrelintide。",
+      "关联管线记录": "3",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "罗氏 官网",
+        "url": "https://www.roche.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:merck",
+    "title": "默沙东 · Merck & Co., Inc.",
+    "group": "企业样本",
+    "sub": "MRK · 海外 · 跨国药企",
+    "url": "https://www.merck.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "MRK",
+      "上市地": "NYSE · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "从翰森授权引进口服 GLP-1 候选 MK-4082；2026 年收购 Terns。",
+      "关联管线记录": "2",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "默沙东 官网",
+        "url": "https://www.merck.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:sanofi",
+    "title": "赛诺菲 · Sanofi",
+    "group": "企业样本",
+    "sub": "SNY · 海外 · 跨国药企",
+    "url": "https://www.sanofi.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "SNY",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "GLP-1 与胰岛素复方的既有布局；本库作为糖尿病存量治疗对照。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "赛诺菲 官网",
+        "url": "https://www.sanofi.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:regeneron",
+    "title": "再生元 · Regeneron Pharmaceuticals, Inc.",
+    "group": "企业样本",
+    "sub": "REGN · 海外 · 跨国药企",
+    "url": "https://www.regeneron.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "REGN",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "跨国药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "与翰森合作开发 olatorepatide（HS-20094）；注射类肠促胰素机制。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "再生元 官网",
+        "url": "https://www.regeneron.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:viking",
+    "title": "维京治疗 · Viking Therapeutics, Inc.",
+    "group": "企业样本",
+    "sub": "VKTX · 海外 · 生物科技",
+    "url": "https://www.vikingtherapeutics.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "VKTX",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "VK2735（GLP-1/GIP）口服和皮下剂型均已进入 III 期。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "维京治疗 官网",
+        "url": "https://www.vikingtherapeutics.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:zealand",
+    "title": "Zealand Pharma · Zealand Pharma A/S",
+    "group": "企业样本",
+    "sub": "ZEAL.CO · 海外 · 生物科技",
+    "url": "https://www.zealandpharma.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "ZEAL.CO",
+      "上市地": "Nasdaq Copenhagen",
+      "地区": "海外",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "与罗氏合作推进 amylin 类似物 petrelintide；与勃林格合作 survodutide。",
+      "关联管线记录": "2",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "Zealand Pharma 官网",
+        "url": "https://www.zealandpharma.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:structure",
+    "title": "Structure Therapeutics · Structure Therapeutics Inc.",
+    "group": "企业样本",
+    "sub": "GPCR · 海外 · 生物科技",
+    "url": "https://www.structuretx.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "GPCR",
+      "上市地": "NASDAQ · 美股",
+      "地区": "海外",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "口服小分子 GLP-1 aleniglipron 已进入 III 期。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "Structure Therapeutics 官网",
+        "url": "https://www.structuretx.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:terns",
+    "title": "Terns Pharmaceuticals · Terns Pharmaceuticals, Inc.",
+    "group": "企业样本",
+    "sub": "TERN · 海外 · 生物科技",
+    "url": "https://www.ternspharma.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "TERN",
+      "上市地": "NASDAQ（被收购前）",
+      "地区": "海外",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "2026 年被默沙东收购；TERN-601（口服 GLP-1）已完成 II 期。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "Terns Pharmaceuticals 官网",
+        "url": "https://www.ternspharma.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:kailera",
+    "title": "Kailera Therapeutics · Kailera Therapeutics, Inc.",
+    "group": "企业样本",
+    "sub": "— · 海外 · 生物科技",
+    "url": "https://www.kailera.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "—",
+      "上市地": "非上市",
+      "地区": "海外",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "从恒瑞获得 HRS9531 等资产的大中华区外权益，推进 ribupatide（KAI-9531）。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "Kailera Therapeutics 官网",
+        "url": "https://www.kailera.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:hengrui",
+    "title": "恒瑞医药 · Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+    "group": "企业样本",
+    "sub": "600276 · 国内 · 创新药企",
+    "url": "https://www.hengrui.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "600276",
+      "上市地": "上交所 · A股",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "瑞普泊肽（HRS9531）处于上市审评；口服小分子 HRS-7535 处于 III 期。",
+      "关联管线记录": "2",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "恒瑞医药 官网",
+        "url": "https://www.hengrui.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:innovent",
+    "title": "信达生物 · Innovent Biologics, Inc.",
+    "group": "企业样本",
+    "sub": "01801 · 国内 · 创新药企",
+    "url": "https://www.innoventbio.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "01801",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "玛仕度肽已在中国获批减重及降糖；另有多项肥胖相关 III 期。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "信达生物 官网",
+        "url": "https://www.innoventbio.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:hansoh",
+    "title": "翰森制药 · Hansoh Pharmaceutical Group Co., Ltd.",
+    "group": "企业样本",
+    "sub": "03692 · 国内 · 创新药企",
+    "url": "https://www.hspharm.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "03692",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "HS-20094（olatorepatide）III 期；向再生元授权，并把口服 GLP-1 HS-10535 授权给默沙东。",
+      "关联管线记录": "2",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "翰森制药 官网",
+        "url": "https://www.hspharm.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:huadong",
+    "title": "华东医药 · Huadong Medicine Co., Ltd.",
+    "group": "企业样本",
+    "sub": "000963 · 国内 · 综合药企",
+    "url": "https://www.eastchinapharm.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "000963",
+      "上市地": "深交所 · A股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "HDM1005、HDM1002 等进入 III 期；业务覆盖医药工业与医美。",
+      "关联管线记录": "2",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "华东医药 官网",
+        "url": "https://www.eastchinapharm.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:ganlee",
+    "title": "甘李药业 · Gan & Lee Pharmaceuticals Co., Ltd.",
+    "group": "企业样本",
+    "sub": "603087 · 国内 · 综合药企",
+    "url": "https://www.ganlee.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "603087",
+      "上市地": "上交所 · A股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "胰岛素商业化企业；GZR18 进入肥胖及糖尿病 III 期。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "甘李药业 官网",
+        "url": "https://www.ganlee.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:tonghua",
+    "title": "通化东宝 · Tonghua Dongbao Pharmaceutical Co., Ltd.",
+    "group": "企业样本",
+    "sub": "600867 · 国内 · 综合药企",
+    "url": "https://www.thdb.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "600867",
+      "上市地": "上交所 · A股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "财务样本",
+      "业务与研发摘要": "胰岛素与糖尿病药企；司美格鲁肽生物类似药完成 III 期并准备申报，另有口服小分子及双靶点管线。",
+      "关联管线记录": "0",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "通化东宝 官网",
+        "url": "https://www.thdb.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:cspc",
+    "title": "石药集团 · CSPC Pharmaceutical Group Limited",
+    "group": "企业样本",
+    "sub": "01093 · 国内 · 综合药企",
+    "url": "https://www.cspc.com.hk/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "01093",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "TG103（GLP-1）处于 III 期、减重 NDA 已获受理；并与阿斯利康开展体重管理管线合作。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "石药集团 官网",
+        "url": "https://www.cspc.com.hk/"
+      }
+    ]
+  },
+  {
+    "id": "company:united",
+    "title": "联邦制药 · The United Laboratories International Holdings Limited",
+    "group": "企业样本",
+    "sub": "03933 · 国内 · 综合药企",
+    "url": "https://www.tul.com.cn/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "03933",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "UBT251（GLP-1/GIP/GCG 三靶点）与诺和诺德合作全球开发；同时经营胰岛素等业务。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "联邦制药 官网",
+        "url": "https://www.tul.com.cn/"
+      }
+    ]
+  },
+  {
+    "id": "company:borui",
+    "title": "博瑞医药 · BrightGene Bio-Medical Technology Co., Ltd.",
+    "group": "企业样本",
+    "sub": "688166 · 国内 · 创新药企",
+    "url": "https://www.brightgermed.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "688166",
+      "上市地": "上交所科创板",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "BGM0504（GLP-1/GIP）处于 III 期；减重 NDA 于 2026-06 获受理。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "博瑞医药 官网",
+        "url": "https://www.brightgermed.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:rayvent",
+    "title": "众生药业 · 众生睿创 · Guangdong Zhongsheng Pharmaceutical Co., Ltd.",
+    "group": "企业样本",
+    "sub": "002317 · 国内 · 创新药企",
+    "url": "https://www.zsyy.com.cn/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "002317",
+      "上市地": "深交所 · A股",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "众生睿创团队推进 RAY1225（GLP-1/GIP）；III 期减重试验已完成。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "众生药业 · 众生睿创 官网",
+        "url": "https://www.zsyy.com.cn/"
+      }
+    ]
+  },
+  {
+    "id": "company:changshan",
+    "title": "常山药业 · Hebei Changshan Biochemical Pharmaceutical Co., Ltd.",
+    "group": "企业样本",
+    "sub": "300255 · 国内 · 综合药企",
+    "url": "https://www.hbcsw.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "300255",
+      "上市地": "深交所 · A股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "财务样本",
+      "业务与研发摘要": "肝素与多肽药企业；艾本那肽减重 I 期尚在筹备（公司互动回复，2026-10）。",
+      "关联管线记录": "0",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "常山药业 官网",
+        "url": "https://www.hbcsw.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:hybio",
+    "title": "翰宇药业 · Shenzhen Hybio Pharmaceutical Co., Ltd.",
+    "group": "企业样本",
+    "sub": "300199 · 国内 · 多肽产业链",
+    "url": "https://www.hybio.com.cn/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "300199",
+      "上市地": "深交所 · A股",
+      "地区": "国内",
+      "类型": "多肽产业链",
+      "样本角色": "财务样本",
+      "业务与研发摘要": "多肽原料药、CDMO 与制剂；推进利拉鲁肽海外注册及司美格鲁肽减重申报。",
+      "关联管线记录": "0",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "翰宇药业 官网",
+        "url": "https://www.hybio.com.cn/"
+      }
+    ]
+  },
+  {
+    "id": "company:jiuyuan",
+    "title": "九源基因 · Hangzhou Jiuyuan Gene Engineering Co., Ltd.",
+    "group": "企业样本",
+    "sub": "02566 · 国内 · 综合药企",
+    "url": "https://www.china-gene.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "02566",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "综合药企",
+      "样本角色": "财务样本",
+      "业务与研发摘要": "司美格鲁肽生物类似药 JY29-2 已在国内首个报产；同时布局基因工程及骨修复。",
+      "关联管线记录": "0",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "九源基因 官网",
+        "url": "https://www.china-gene.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:sciwind",
+    "title": "先为达生物 · Hangzhou Sciwind Biosciences Co., Ltd.",
+    "group": "企业样本",
+    "sub": "H5188（招股书） · 国内 · 生物科技",
+    "url": "https://www.sciwindbio.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "H5188（招股书）",
+      "上市地": "非上市",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "埃诺格鲁肽（XW003）已在中国获批；继续推进长效/口服等代谢管线。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "先为达生物 官网",
+        "url": "https://www.sciwindbio.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:pegbio",
+    "title": "派格生物 · PegBio Co., Ltd.",
+    "group": "企业样本",
+    "sub": "02565 · 国内 · 生物科技",
+    "url": "https://www.pegbio.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "02565",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "PB-119 于 2025-11 在中国获批；专注代谢疾病创新药。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "派格生物 官网",
+        "url": "https://www.pegbio.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:innogen",
+    "title": "银诺医药 · Innogen Pharmaceuticals (Guangzhou) Co., Ltd.",
+    "group": "企业样本",
+    "sub": "02591 · 国内 · 生物科技",
+    "url": "https://www.innogenpharm.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "02591",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "依苏帕格鲁肽α（怡诺轻）已获批 T2D；肥胖 III 期进行中。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "银诺医药 官网",
+        "url": "https://www.innogenpharm.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:ascletis",
+    "title": "歌礼制药 · Ascletis Pharma Inc.",
+    "group": "企业样本",
+    "sub": "01672 · 国内 · 生物科技",
+    "url": "https://www.ascletis.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "01672",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "ASC30 口服小分子 GLP-1 进入 III 期；持续布局代谢疾病。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "歌礼制药 官网",
+        "url": "https://www.ascletis.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:laekna",
+    "title": "来凯医药 · Laekna, Inc.",
+    "group": "企业样本",
+    "sub": "02105 · 国内 · 生物科技",
+    "url": "https://www.laekna.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "02105",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "LAE102（ActRIIA 抗体）探索与肠促胰素联用的肌肉保留策略，肥胖 II 期尚未招募。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "来凯医药 官网",
+        "url": "https://www.laekna.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:vincentage",
+    "title": "成都闻泰医药 · Vincentage Pharma Co., Ltd.",
+    "group": "企业样本",
+    "sub": "— · 国内 · 生物科技",
+    "url": "https://www.corxelbio.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "—",
+      "上市地": "非上市",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "VCT220 为口服非肽类 GLP-1 受体激动剂，关键 III 期已完成。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "成都闻泰医药 官网",
+        "url": "https://www.corxelbio.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:minwei",
+    "title": "上海民为生物 · Shanghai Minwei Biotechnology Co., Ltd.",
+    "group": "企业样本",
+    "sub": "— · 国内 · 生物科技",
+    "url": "http://www.minweibiotech.cn/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "—",
+      "上市地": "非上市 · 乐普医疗子公司",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "MWN109（GLP-1/GIP/GCG 三靶点）进入 III 期；由乐普医疗子公司民为生物研发。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "上海民为生物 官网",
+        "url": "http://www.minweibiotech.cn/"
+      }
+    ]
+  },
+  {
+    "id": "company:qlbiopharm",
+    "title": "北京质肽生物 · Beijing QL Biopharmaceutical Co., Ltd.",
+    "group": "企业样本",
+    "sub": "— · 国内 · 生物科技",
+    "url": "https://qlbiopharm.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "—",
+      "上市地": "非上市",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本",
+      "业务与研发摘要": "zovaglutide（ZT002）每月一次 GLP-1 进入 III 期；布局口服多肽与复方。",
+      "关联管线记录": "1",
+      "财务数据": "本版未采集标准化财务序列",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "北京质肽生物 官网",
+        "url": "https://qlbiopharm.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:huamedicine",
+    "title": "华领医药 · Hua Medicine",
+    "group": "企业样本",
+    "sub": "02552 · 国内 · 生物科技",
+    "url": "https://www.huamedicine.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "02552",
+      "上市地": "港交所 · 港股",
+      "地区": "国内",
+      "类型": "生物科技",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "dorzagliatin（葡萄糖激酶激活剂）已在中国获批用于 T2D。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "华领医药 官网",
+        "url": "https://www.huamedicine.com/"
+      }
+    ]
+  },
+  {
+    "id": "company:chipscreen",
+    "title": "微芯生物 · Shenzhen Chipscreen Biosciences Co., Ltd.",
+    "group": "企业样本",
+    "sub": "688321 · 国内 · 创新药企",
+    "url": "https://www.chipscreen.com/",
+    "period": "2026-12-17",
+    "fields": {
+      "证券代码": "688321",
+      "上市地": "上交所科创板",
+      "地区": "国内",
+      "类型": "创新药企",
+      "样本角色": "管线样本 / 财务样本",
+      "业务与研发摘要": "chiglitazar（PPAR 激动剂）已在中国获批用于 T2D。",
+      "关联管线记录": "1",
+      "财务数据": "2022–2025 年度快照（本版已采集）",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "微芯生物 官网",
+        "url": "https://www.chipscreen.com/"
+      }
+    ]
+  },
+  {
+    "id": "asset:tirzepatide",
+    "title": "替尔泊肽 · Tirzepatide",
+    "group": "药物研发",
+    "sub": "礼来 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT04184622",
+    "period": "2025-07-24",
+    "fields": {
+      "研发方": "礼来",
+      "作用机制": "GIP / GLP-1 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT04184622 · III期 · 已完成",
+      "试验入组人数": "2539",
+      "试验登记更新": "2025-07-24",
+      "进展说明": "美国已用于 T2D 与体重管理；中国亦有上市布局。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04184622",
+        "url": "https://clinicaltrials.gov/study/NCT04184622"
+      },
+      {
+        "label": "FDA 药品数据库 · Mounjaro",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866"
+      },
+      {
+        "label": "FDA 药品数据库 · Zepbound",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806"
+      }
+    ]
+  },
+  {
+    "id": "asset:orforglipron",
+    "title": "Orforglipron",
+    "group": "药物研发",
+    "sub": "礼来 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT05869903",
+    "period": "2026-08-14",
+    "fields": {
+      "研发方": "礼来",
+      "作用机制": "口服非肽类 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "已上市",
+      "代表试验": "NCT05869903 · III期 · 进行中 · 未招募",
+      "试验入组人数": "3127",
+      "试验登记更新": "2026-08-14",
+      "进展说明": "FDA 于 2026-04-01 批准（商品名 Foundayo）用于肥胖/超重长期体重管理。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05869903",
+        "url": "https://clinicaltrials.gov/study/NCT05869903"
+      },
+      {
+        "label": "FDA · Foundayo 批准公告",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+      }
+    ]
+  },
+  {
+    "id": "asset:retatrutide",
+    "title": "Retatrutide",
+    "group": "药物研发",
+    "sub": "礼来 · 三靶点",
+    "url": "https://clinicaltrials.gov/study/NCT05931367",
+    "period": "2026-12-09",
+    "fields": {
+      "研发方": "礼来",
+      "作用机制": "GIP / GLP-1 / 胰高血糖素三重受体激动剂",
+      "机制类别": "三靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT05931367 · III期 · 已完成",
+      "试验入组人数": "445",
+      "试验登记更新": "2026-12-09",
+      "进展说明": "III 期肥胖试验已完成登记；尚未核对获批信息。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05931367",
+        "url": "https://clinicaltrials.gov/study/NCT05931367"
+      }
+    ]
+  },
+  {
+    "id": "asset:eloralintide",
+    "title": "Eloralintide",
+    "group": "药物研发",
+    "sub": "礼来 · 胰淀素相关",
+    "url": "https://clinicaltrials.gov/study/NCT07321886",
+    "period": "2026-12-04",
+    "fields": {
+      "研发方": "礼来",
+      "作用机制": "长效胰淀素受体激动剂",
+      "机制类别": "胰淀素相关",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07321886 · III期 · 招募中",
+      "试验入组人数": "2250",
+      "试验登记更新": "2026-12-04",
+      "进展说明": "多项 III 期在肥胖及合并症人群中开展。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07321886",
+        "url": "https://clinicaltrials.gov/study/NCT07321886"
+      }
+    ]
+  },
+  {
+    "id": "asset:semaglutide",
+    "title": "司美格鲁肽 · Semaglutide",
+    "group": "药物研发",
+    "sub": "诺和诺德 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT03548935",
+    "period": "2021-11-19",
+    "fields": {
+      "研发方": "诺和诺德",
+      "作用机制": "GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射 / 口服",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT03548935 · III期 · 已完成",
+      "试验入组人数": "1961",
+      "试验登记更新": "2021-11-19",
+      "进展说明": "多剂型、多适应症已获批；本库不按剂型拆分资产。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT03548935",
+        "url": "https://clinicaltrials.gov/study/NCT03548935"
+      },
+      {
+        "label": "DailyMed · semaglutide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=semaglutide"
+      }
+    ]
+  },
+  {
+    "id": "asset:liraglutide",
+    "title": "利拉鲁肽 · Liraglutide",
+    "group": "药物研发",
+    "sub": "诺和诺德 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT01272219",
+    "period": "2018-01-19",
+    "fields": {
+      "研发方": "诺和诺德",
+      "作用机制": "GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT01272219 · III期 · 已完成",
+      "试验入组人数": "3731",
+      "试验登记更新": "2018-01-19",
+      "进展说明": "早期肠促胰素商业化资产，纳入历史对照。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT01272219",
+        "url": "https://clinicaltrials.gov/study/NCT01272219"
+      },
+      {
+        "label": "DailyMed · liraglutide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=liraglutide"
+      }
+    ]
+  },
+  {
+    "id": "asset:cagrisema",
+    "title": "CagriSema",
+    "group": "药物研发",
+    "sub": "诺和诺德 · 胰淀素相关",
+    "url": "https://clinicaltrials.gov/study/NCT06131437",
+    "period": "2026-12-11",
+    "fields": {
+      "研发方": "诺和诺德",
+      "作用机制": "长效胰淀素类似物 + GLP-1 受体激动剂复方",
+      "机制类别": "胰淀素相关",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06131437 · III期 · 已完成",
+      "试验入组人数": "809",
+      "试验登记更新": "2026-12-11",
+      "进展说明": "美国 NDA 于 2025-12 递交；截至 2026-11-15 公司公告仍称未获批。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06131437",
+        "url": "https://clinicaltrials.gov/study/NCT06131437"
+      },
+      {
+        "label": "Novo Nordisk · ObesityWeek 2026 公告",
+        "url": "https://novonordisk.mediaroom.com/2026-11-15-Novos-CagriSema-was-associated-with-25-mean-weight-loss-among-early-responders-in-a-post-hoc-analysis-of-REDEFINE-1-presented-at-ObesityWeek-R-2026"
+      }
+    ]
+  },
+  {
+    "id": "asset:zenagamtide",
+    "title": "Zenagamtide",
+    "group": "药物研发",
+    "sub": "诺和诺德 · 胰淀素相关",
+    "url": "https://clinicaltrials.gov/study/NCT07931599",
+    "period": "2026-12-15",
+    "fields": {
+      "研发方": "诺和诺德",
+      "作用机制": "GLP-1 与胰淀素受体共同激动",
+      "机制类别": "胰淀素相关",
+      "给药方式": "口服 / 皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07931599 · III期 · 招募中",
+      "试验入组人数": "1060",
+      "试验登记更新": "2026-12-15",
+      "进展说明": "新药物名 zenagamtide；原披露名 amycretin。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07931599",
+        "url": "https://clinicaltrials.gov/study/NCT07931599"
+      }
+    ]
+  },
+  {
+    "id": "asset:maridebart",
+    "title": "Maridebart cafraglutide",
+    "group": "药物研发",
+    "sub": "安进 · 其他代谢机制",
+    "url": "https://clinicaltrials.gov/study/NCT06858878",
+    "period": "2026-12-16",
+    "fields": {
+      "研发方": "安进",
+      "作用机制": "GLP-1 受体激动剂 / GIP 受体拮抗剂",
+      "机制类别": "其他代谢机制",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06858878 · III期 · 进行中 · 未招募",
+      "试验入组人数": "1105",
+      "试验登记更新": "2026-12-16",
+      "进展说明": "抗体-多肽偶联机制，与常见 GIP 激动剂方向不同。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06858878",
+        "url": "https://clinicaltrials.gov/study/NCT06858878"
+      }
+    ]
+  },
+  {
+    "id": "asset:berobenatide",
+    "title": "Berobenatide",
+    "group": "药物研发",
+    "sub": "辉瑞 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07823608",
+    "period": "2026-12-11",
+    "fields": {
+      "研发方": "辉瑞",
+      "作用机制": "超长效 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射（月度）",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07823608 · III期 · 招募中",
+      "试验入组人数": "258",
+      "试验登记更新": "2026-12-11",
+      "进展说明": "来自对 Metsera 的收购；III 期推进月度给药。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07823608",
+        "url": "https://clinicaltrials.gov/study/NCT07823608"
+      }
+    ]
+  },
+  {
+    "id": "asset:elecoglipron",
+    "title": "Elecoglipron",
+    "group": "药物研发",
+    "sub": "阿斯利康 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07662044",
+    "period": "2026-12-11",
+    "fields": {
+      "研发方": "阿斯利康",
+      "作用机制": "口服非肽类 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07662044 · III期 · 招募中",
+      "试验入组人数": "800",
+      "试验登记更新": "2026-12-11",
+      "进展说明": "III 期探索单药及联合方案。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07662044",
+        "url": "https://clinicaltrials.gov/study/NCT07662044"
+      }
+    ]
+  },
+  {
+    "id": "asset:lenbelintide",
+    "title": "Lenbelintide",
+    "group": "药物研发",
+    "sub": "阿斯利康 · 胰淀素相关",
+    "url": "https://clinicaltrials.gov/study/NCT07784725",
+    "period": "2026-10-30",
+    "fields": {
+      "研发方": "阿斯利康",
+      "作用机制": "长效选择性胰淀素受体激动剂（SARA）",
+      "机制类别": "胰淀素相关",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07784725 · III期 · 招募中",
+      "试验入组人数": "2500",
+      "试验登记更新": "2026-10-30",
+      "进展说明": "III 期评估作为肠促胰素疗法辅助或单用。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07784725",
+        "url": "https://clinicaltrials.gov/study/NCT07784725"
+      }
+    ]
+  },
+  {
+    "id": "asset:survodutide",
+    "title": "Survodutide",
+    "group": "药物研发",
+    "sub": "勃林格殷格翰 / Zealand Pharma · GLP-1/GCG 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07850050",
+    "period": "2026-12-15",
+    "fields": {
+      "研发方": "勃林格殷格翰 / Zealand Pharma",
+      "作用机制": "GLP-1 / 胰高血糖素双受体激动剂",
+      "机制类别": "GLP-1/GCG 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07850050 · III期 · 招募中",
+      "试验入组人数": "600",
+      "试验登记更新": "2026-12-15",
+      "进展说明": "由勃林格殷格翰与 Zealand 共同开发；另有 MASH 等研究。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07850050",
+        "url": "https://clinicaltrials.gov/study/NCT07850050"
+      }
+    ]
+  },
+  {
+    "id": "asset:enicepatide",
+    "title": "Enicepatide",
+    "group": "药物研发",
+    "sub": "罗氏 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07351058",
+    "period": "2026-12-08",
+    "fields": {
+      "研发方": "罗氏",
+      "作用机制": "GIP / GLP-1 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07351058 · III期 · 招募中",
+      "试验入组人数": "1600",
+      "试验登记更新": "2026-12-08",
+      "进展说明": "罗氏收购 Carmot 后获得。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07351058",
+        "url": "https://clinicaltrials.gov/study/NCT07351058"
+      }
+    ]
+  },
+  {
+    "id": "asset:tifeglipron",
+    "title": "Tifeglipron",
+    "group": "药物研发",
+    "sub": "罗氏 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07081958",
+    "period": "2026-11-12",
+    "fields": {
+      "研发方": "罗氏",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "II期",
+      "代表试验": "NCT07081958 · II期 · 已完成",
+      "试验入组人数": "352",
+      "试验登记更新": "2026-11-12",
+      "进展说明": "II 期与安慰剂/司美格鲁肽对照。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07081958",
+        "url": "https://clinicaltrials.gov/study/NCT07081958"
+      }
+    ]
+  },
+  {
+    "id": "asset:petrelintide",
+    "title": "Petrelintide",
+    "group": "药物研发",
+    "sub": "Zealand Pharma / 罗氏 · 胰淀素相关",
+    "url": "https://clinicaltrials.gov/study/NCT07843472",
+    "period": "2026-12-14",
+    "fields": {
+      "研发方": "Zealand Pharma / 罗氏",
+      "作用机制": "长效胰淀素类似物",
+      "机制类别": "胰淀素相关",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07843472 · III期 · 招募中",
+      "试验入组人数": "2500",
+      "试验登记更新": "2026-12-14",
+      "进展说明": "2025 年罗氏与 Zealand 达成共同开发和商业化协议。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07843472",
+        "url": "https://clinicaltrials.gov/study/NCT07843472"
+      }
+    ]
+  },
+  {
+    "id": "asset:olatorepatide",
+    "title": "奥莱泊肽 · Olatorepatide",
+    "group": "药物研发",
+    "sub": "翰森制药 / 再生元 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07993414",
+    "period": "2026-12-14",
+    "fields": {
+      "研发方": "翰森制药 / 再生元",
+      "作用机制": "GIP / GLP-1 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07993414 · III期 · 尚未招募",
+      "试验入组人数": "140",
+      "试验登记更新": "2026-12-14",
+      "进展说明": "翰森原研；Regeneron 在中国区外合作开发。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07993414",
+        "url": "https://clinicaltrials.gov/study/NCT07993414"
+      }
+    ]
+  },
+  {
+    "id": "asset:mk4082",
+    "title": "MK-4082",
+    "group": "药物研发",
+    "sub": "默沙东 / 翰森制药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07388667",
+    "period": "2026-09-23",
+    "fields": {
+      "研发方": "默沙东 / 翰森制药",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "I期",
+      "代表试验": "NCT07388667 · I期 · 已完成",
+      "试验入组人数": "122",
+      "试验登记更新": "2026-09-23",
+      "进展说明": "由翰森授权给默沙东；公开 I 期登记显示健康超重受试者研究。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07388667",
+        "url": "https://clinicaltrials.gov/study/NCT07388667"
+      }
+    ]
+  },
+  {
+    "id": "asset:vk2735",
+    "title": "VK2735",
+    "group": "药物研发",
+    "sub": "维京治疗 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07104383",
+    "period": "2026-04-07",
+    "fields": {
+      "研发方": "维京治疗",
+      "作用机制": "GLP-1 / GIP 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射 / 口服",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07104383 · III期 · 进行中 · 未招募",
+      "试验入组人数": "1100",
+      "试验登记更新": "2026-04-07",
+      "进展说明": "皮下及口服剂型分别进入 III 期。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07104383",
+        "url": "https://clinicaltrials.gov/study/NCT07104383"
+      }
+    ]
+  },
+  {
+    "id": "asset:aleniglipron",
+    "title": "Aleniglipron",
+    "group": "药物研发",
+    "sub": "Structure Therapeutics · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07654374",
+    "period": "2026-10-20",
+    "fields": {
+      "研发方": "Structure Therapeutics",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07654374 · III期 · 招募中",
+      "试验入组人数": "1100",
+      "试验登记更新": "2026-10-20",
+      "进展说明": "III 期入组肥胖/超重合并 T2D 人群。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07654374",
+        "url": "https://clinicaltrials.gov/study/NCT07654374"
+      }
+    ]
+  },
+  {
+    "id": "asset:tern601",
+    "title": "TERN-601",
+    "group": "药物研发",
+    "sub": "Terns Pharmaceuticals / 默沙东 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06854952",
+    "period": "2026-08-10",
+    "fields": {
+      "研发方": "Terns Pharmaceuticals / 默沙东",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "II期",
+      "代表试验": "NCT06854952 · II期 · 已完成",
+      "试验入组人数": "167",
+      "试验登记更新": "2026-08-10",
+      "进展说明": "Terns 于 2026 年被默沙东收购；II 期已完成登记。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06854952",
+        "url": "https://clinicaltrials.gov/study/NCT06854952"
+      }
+    ]
+  },
+  {
+    "id": "asset:lixisenatide",
+    "title": "利司那肽 · Lixisenatide",
+    "group": "药物研发",
+    "sub": "赛诺菲 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT00712673",
+    "period": "2016-12-15",
+    "fields": {
+      "研发方": "赛诺菲",
+      "作用机制": "GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT00712673 · III期 · 已完成",
+      "试验入组人数": "680",
+      "试验登记更新": "2016-12-15",
+      "进展说明": "较早获批的促胰岛素 GLP-1；纳入糖尿病存量治疗对照。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT00712673",
+        "url": "https://clinicaltrials.gov/study/NCT00712673"
+      },
+      {
+        "label": "DailyMed · lixisenatide 标签检索",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lixisenatide"
+      }
+    ]
+  },
+  {
+    "id": "asset:mazdutide",
+    "title": "玛仕度肽 · Mazdutide",
+    "group": "药物研发",
+    "sub": "信达生物 · GLP-1/GCG 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT05607680",
+    "period": "2024-11-12",
+    "fields": {
+      "研发方": "信达生物",
+      "作用机制": "GLP-1 / 胰高血糖素双受体激动剂",
+      "机制类别": "GLP-1/GCG 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT05607680 · III期 · 已完成",
+      "试验入组人数": "610",
+      "试验登记更新": "2024-11-12",
+      "进展说明": "NMPA 于 2025-06-27 批准其用于肥胖/超重体重管理；亦已获批降糖。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05607680",
+        "url": "https://clinicaltrials.gov/study/NCT05607680"
+      },
+      {
+        "label": "NMPA · 玛仕度肽获批",
+        "url": "https://www.nmpa.gov.cn/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20250627145044169.html?type=pc&m="
+      }
+    ]
+  },
+  {
+    "id": "asset:hrs9531",
+    "title": "瑞普泊肽 · HRS9531",
+    "group": "药物研发",
+    "sub": "恒瑞医药 / Kailera Therapeutics · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06396429",
+    "period": "2025-07-11",
+    "fields": {
+      "研发方": "恒瑞医药 / Kailera Therapeutics",
+      "作用机制": "GIP / GLP-1 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射（片剂在研）",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06396429 · III期 · 已完成",
+      "试验入组人数": "567",
+      "试验登记更新": "2025-07-11",
+      "进展说明": "减重 NDA 于 2025-09 获受理，T2D NDA 于 2026-09 获受理，尚在审评。大中华区外权益由 Kailera 开发。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06396429",
+        "url": "https://clinicaltrials.gov/study/NCT06396429"
+      },
+      {
+        "label": "恒瑞医药 · T2D 上市申请获受理",
+        "url": "https://www.hengrui.com/media/detail-1031.html"
+      }
+    ]
+  },
+  {
+    "id": "asset:hrs7535",
+    "title": "HRS-7535",
+    "group": "药物研发",
+    "sub": "恒瑞医药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06904105",
+    "period": "2026-07-27",
+    "fields": {
+      "研发方": "恒瑞医药",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06904105 · III期 · 已完成",
+      "试验入组人数": "556",
+      "试验登记更新": "2026-07-27",
+      "进展说明": "III 期肥胖试验已完成登记；多项合并症研究推进。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06904105",
+        "url": "https://clinicaltrials.gov/study/NCT06904105"
+      }
+    ]
+  },
+  {
+    "id": "asset:hdm1005",
+    "title": "HDM1005",
+    "group": "药物研发",
+    "sub": "华东医药 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07794397",
+    "period": "2026-08-31",
+    "fields": {
+      "研发方": "华东医药",
+      "作用机制": "长效 GLP-1 / GIP 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07794397 · III期 · 尚未招募",
+      "试验入组人数": "200",
+      "试验登记更新": "2026-08-31",
+      "进展说明": "多项 III 期于 2026 年登记，尚未开始招募。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07794397",
+        "url": "https://clinicaltrials.gov/study/NCT07794397"
+      }
+    ]
+  },
+  {
+    "id": "asset:hdm1002",
+    "title": "HDM1002",
+    "group": "药物研发",
+    "sub": "华东医药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07193459",
+    "period": "2025-09-25",
+    "fields": {
+      "研发方": "华东医药",
+      "作用机制": "口服小分子 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT07193459 · III期 · 招募中",
+      "试验入组人数": "360",
+      "试验登记更新": "2025-09-25",
+      "进展说明": "III 期 T2D 研究招募中。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07193459",
+        "url": "https://clinicaltrials.gov/study/NCT07193459"
+      }
+    ]
+  },
+  {
+    "id": "asset:gzr18",
+    "title": "GZR18",
+    "group": "药物研发",
+    "sub": "甘李药业 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06728124",
+    "period": "2026-11-12",
+    "fields": {
+      "研发方": "甘李药业",
+      "作用机制": "长效 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06728124 · III期 · 已完成",
+      "试验入组人数": "640",
+      "试验登记更新": "2026-11-12",
+      "进展说明": "III 期肥胖试验已完成登记；亦有头对头司美格鲁肽研究。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06728124",
+        "url": "https://clinicaltrials.gov/study/NCT06728124"
+      }
+    ]
+  },
+  {
+    "id": "asset:bgm0504",
+    "title": "BGM0504",
+    "group": "药物研发",
+    "sub": "博瑞医药 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06716216",
+    "period": "2026-11-13",
+    "fields": {
+      "研发方": "博瑞医药",
+      "作用机制": "GIP / GLP-1 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06716216 · III期 · 已完成",
+      "试验入组人数": "553",
+      "试验登记更新": "2026-11-13",
+      "进展说明": "III 期 T2D 试验完成；减重 NDA 于 2026-06 获受理，尚待批准。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06716216",
+        "url": "https://clinicaltrials.gov/study/NCT06716216"
+      }
+    ]
+  },
+  {
+    "id": "asset:ray1225",
+    "title": "RAY1225",
+    "group": "药物研发",
+    "sub": "众生药业 · 众生睿创 · GIP/GLP-1 双靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06893016",
+    "period": "2026-12-11",
+    "fields": {
+      "研发方": "众生药业 · 众生睿创",
+      "作用机制": "长效 GLP-1 / GIP 双受体激动剂",
+      "机制类别": "GIP/GLP-1 双靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT06893016 · III期 · 已完成",
+      "试验入组人数": "641",
+      "试验登记更新": "2026-12-11",
+      "进展说明": "III 期减重试验已完成登记。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06893016",
+        "url": "https://clinicaltrials.gov/study/NCT06893016"
+      }
+    ]
+  },
+  {
+    "id": "asset:ubt251",
+    "title": "UBT251",
+    "group": "药物研发",
+    "sub": "联邦制药 / 诺和诺德 · 三靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07177469",
+    "period": "2026-11-05",
+    "fields": {
+      "研发方": "联邦制药 / 诺和诺德",
+      "作用机制": "GLP-1 / GIP / 胰高血糖素三重受体激动剂",
+      "机制类别": "三靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "II期",
+      "代表试验": "NCT07177469 · II期 · 已完成",
+      "试验入组人数": "205",
+      "试验登记更新": "2026-11-05",
+      "进展说明": "联邦制药原研；诺和诺德负责大中华区外开发，III 期尚未开始。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07177469",
+        "url": "https://clinicaltrials.gov/study/NCT07177469"
+      }
+    ]
+  },
+  {
+    "id": "asset:tg103",
+    "title": "TG103",
+    "group": "药物研发",
+    "sub": "石药集团 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT05997576",
+    "period": "2025-08-11",
+    "fields": {
+      "研发方": "石药集团",
+      "作用机制": "GLP-1-Fc 融合蛋白",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "III期",
+      "代表试验": "NCT05997576 · III期 · 已完成",
+      "试验入组人数": "675",
+      "试验登记更新": "2025-08-11",
+      "进展说明": "III 期肥胖试验完成；减重 NDA 于 2025-10 获受理，尚待批准。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05997576",
+        "url": "https://clinicaltrials.gov/study/NCT05997576"
+      }
+    ]
+  },
+  {
+    "id": "asset:asc30",
+    "title": "ASC30",
+    "group": "药物研发",
+    "sub": "歌礼制药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07743450",
+    "period": "2026-09-16",
+    "fields": {
+      "研发方": "歌礼制药",
+      "作用机制": "口服非肽类 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07743450 · III期 · 招募中",
+      "试验入组人数": "1560",
+      "试验登记更新": "2026-09-16",
+      "进展说明": "口服片剂进入 III 期；另有注射剂型早期研究。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07743450",
+        "url": "https://clinicaltrials.gov/study/NCT07743450"
+      }
+    ]
+  },
+  {
+    "id": "asset:lae102",
+    "title": "LAE102",
+    "group": "药物研发",
+    "sub": "来凯医药 · 其他代谢机制",
+    "url": "https://clinicaltrials.gov/study/NCT07671391",
+    "period": "2026-06-26",
+    "fields": {
+      "研发方": "来凯医药",
+      "作用机制": "ActRIIA 单克隆抗体",
+      "机制类别": "其他代谢机制",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重（肌肉保留）",
+      "阶段": "II期",
+      "代表试验": "NCT07671391 · II期 · 尚未招募",
+      "试验入组人数": "60",
+      "试验登记更新": "2026-06-26",
+      "进展说明": "非 GLP-1：探索与肠促胰素联用的肌肉保留策略。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07671391",
+        "url": "https://clinicaltrials.gov/study/NCT07671391"
+      }
+    ]
+  },
+  {
+    "id": "asset:xw003",
+    "title": "埃诺格鲁肽 · Ecnoglutide",
+    "group": "药物研发",
+    "sub": "先为达生物 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT05813795",
+    "period": "2025-04-30",
+    "fields": {
+      "研发方": "先为达生物",
+      "作用机制": "长效 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重 / 2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT05813795 · III期 · 已完成",
+      "试验入组人数": "664",
+      "试验登记更新": "2025-04-30",
+      "进展说明": "NMPA 2026-03-03 批准（S20260013/S20260014）；公司披露覆盖 T2D 和肥胖。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT05813795",
+        "url": "https://clinicaltrials.gov/study/NCT05813795"
+      },
+      {
+        "label": "NMPA · 批准证明文件送达信息",
+        "url": "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260306153250121.html?type=pc&m="
+      }
+    ]
+  },
+  {
+    "id": "asset:pb119",
+    "title": "PB-119",
+    "group": "药物研发",
+    "sub": "派格生物 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT04504396",
+    "period": "2023-07-28",
+    "fields": {
+      "研发方": "派格生物",
+      "作用机制": "聚乙二醇修饰 exenatide 长效 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT04504396 · III期 · 已完成",
+      "试验入组人数": "620",
+      "试验登记更新": "2023-07-28",
+      "进展说明": "NMPA 2025-11 批准；派格生物 2025 年报披露。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04504396",
+        "url": "https://clinicaltrials.gov/study/NCT04504396"
+      }
+    ]
+  },
+  {
+    "id": "asset:efsubaglutide",
+    "title": "依苏帕格鲁肽α",
+    "group": "药物研发",
+    "sub": "银诺医药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06921486",
+    "period": "2026-01-30",
+    "fields": {
+      "研发方": "银诺医药",
+      "作用机制": "长效 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "2型糖尿病 / 肥胖/超重",
+      "阶段": "已上市",
+      "代表试验": "NCT06921486 · II期 / III期 · 进行中 · 未招募",
+      "试验入组人数": "1003",
+      "试验登记更新": "2026-01-30",
+      "进展说明": "2025 年获 NMPA 批准用于 T2D，2026 年新增 Q2W 给药方案；肥胖适应症 III 期进行中。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06921486",
+        "url": "https://clinicaltrials.gov/study/NCT06921486"
+      },
+      {
+        "label": "银诺医药 · Q2W 给药方案获批",
+        "url": "https://innogenpharm.com/zh/news/4567901"
+      }
+    ]
+  },
+  {
+    "id": "asset:vct220",
+    "title": "VCT220",
+    "group": "药物研发",
+    "sub": "成都闻泰医药 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT06939296",
+    "period": "2026-09-16",
+    "fields": {
+      "研发方": "成都闻泰医药",
+      "作用机制": "口服非肽类 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "口服",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT06939296 · III期 · 已完成",
+      "试验入组人数": "840",
+      "试验登记更新": "2026-09-16",
+      "进展说明": "III 期关键试验已完成登记；公司公布积极顶线结果。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT06939296",
+        "url": "https://clinicaltrials.gov/study/NCT06939296"
+      }
+    ]
+  },
+  {
+    "id": "asset:mwn109",
+    "title": "MWN109",
+    "group": "药物研发",
+    "sub": "上海民为生物 · 三靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07778693",
+    "period": "2026-08-21",
+    "fields": {
+      "研发方": "上海民为生物",
+      "作用机制": "GLP-1 / GIP / 胰高血糖素三重受体激动剂",
+      "机制类别": "三靶点",
+      "给药方式": "皮下注射",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07778693 · III期 · 尚未招募",
+      "试验入组人数": "760",
+      "试验登记更新": "2026-08-21",
+      "进展说明": "III 期尚未开始招募；上海民为生物为乐普医疗子公司。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07778693",
+        "url": "https://clinicaltrials.gov/study/NCT07778693"
+      }
+    ]
+  },
+  {
+    "id": "asset:zovaglutide",
+    "title": "Zovaglutide",
+    "group": "药物研发",
+    "sub": "北京质肽生物 · GLP-1 单靶点",
+    "url": "https://clinicaltrials.gov/study/NCT07230119",
+    "period": "2026-08-03",
+    "fields": {
+      "研发方": "北京质肽生物",
+      "作用机制": "每月一次 GLP-1 受体激动剂",
+      "机制类别": "GLP-1 单靶点",
+      "给药方式": "皮下注射（月度）",
+      "研究领域": "肥胖/超重",
+      "阶段": "III期",
+      "代表试验": "NCT07230119 · III期 · 进行中 · 未招募",
+      "试验入组人数": "755",
+      "试验登记更新": "2026-08-03",
+      "进展说明": "III 期 HORIZON-1 进行中；长效给药频次是主要差异化。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT07230119",
+        "url": "https://clinicaltrials.gov/study/NCT07230119"
+      }
+    ]
+  },
+  {
+    "id": "asset:dorzagliatin",
+    "title": "多格列艾汀 · Dorzagliatin",
+    "group": "药物研发",
+    "sub": "华领医药 · 其他代谢机制",
+    "url": "https://clinicaltrials.gov/study/NCT03141073",
+    "period": "2021-08-26",
+    "fields": {
+      "研发方": "华领医药",
+      "作用机制": "葡萄糖激酶激活剂",
+      "机制类别": "其他代谢机制",
+      "给药方式": "口服",
+      "研究领域": "2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT03141073 · III期 · 已完成",
+      "试验入组人数": "767",
+      "试验登记更新": "2021-08-26",
+      "进展说明": "已在中国获批 T2D；用于呈现 GLP-1 之外的口服降糖机制。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT03141073",
+        "url": "https://clinicaltrials.gov/study/NCT03141073"
+      },
+      {
+        "label": "华领医药官网",
+        "url": "https://www.huamedicine.com/"
+      }
+    ]
+  },
+  {
+    "id": "asset:chiglitazar",
+    "title": "西格列他钠 · Chiglitazar",
+    "group": "药物研发",
+    "sub": "微芯生物 · 其他代谢机制",
+    "url": "https://clinicaltrials.gov/study/NCT04807348",
+    "period": "2024-07-15",
+    "fields": {
+      "研发方": "微芯生物",
+      "作用机制": "PPAR 泛激动剂",
+      "机制类别": "其他代谢机制",
+      "给药方式": "口服",
+      "研究领域": "2型糖尿病",
+      "阶段": "已上市",
+      "代表试验": "NCT04807348 · III期 · 已完成",
+      "试验入组人数": "533",
+      "试验登记更新": "2024-07-15",
+      "进展说明": "已在中国获批 T2D；用于呈现非 GLP-1 的糖尿病治疗机制。",
+      "数据核查日": "2026-12-17"
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov · NCT04807348",
+        "url": "https://clinicaltrials.gov/study/NCT04807348"
+      },
+      {
+        "label": "微芯生物官网",
+        "url": "https://www.chipscreen.com/"
+      }
+    ]
+  },
+  {
+    "id": "disease:obesity",
+    "title": "肥胖症 · 美国成人",
+    "group": "疾病研究",
+    "sub": "NCHS / NHANES · CDC Data Brief 508",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+    "period": "2021.08–2023.08",
+    "fields": {
+      "资料来源": "NCHS / NHANES · CDC Data Brief 508",
+      "时间口径": "2021.08–2023.08",
       "20 岁及以上": "40.3%",
       "20–39 岁": "35.5%",
       "40–59 岁": "46.4%",
       "60 岁及以上": "38.9%",
-      "口径": "美国 NHANES 实测 BMI ≥30，粗患病率，表 1。调查患病人数不能直接折算为用药人数。"
-    }
+      "解读限制": "口径：美国 NHANES 实测 BMI ≥30 的成人肥胖粗患病率。；患病率不能直接折算为用药人数、治疗率或市场规模。"
+    },
+    "sources": [
+      {
+        "label": "NCHS / NHANES · CDC Data Brief 508",
+        "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm"
+      }
+    ]
   },
   {
-    "id": "NCT04184622",
-    "title": "Tirzepatide · 替尔泊肽",
-    "group": "药物研发",
-    "sub": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight",
-    "url": "https://clinicaltrials.gov/study/NCT04184622",
-    "period": "2025-07-24",
+    "id": "disease:diabetes",
+    "title": "糖尿病 · 美国人群",
+    "group": "疾病研究",
+    "sub": "CDC · National Diabetes Statistics Report",
+    "url": "https://www.cdc.gov/diabetes/php/data-research/index.html",
+    "period": "2023 年估计",
     "fields": {
-      "申办方": "Eli Lilly and Company",
-      "阶段": "PHASE3",
-      "状态": "COMPLETED",
-      "入组人数": "2539",
-      "主要终点": "Percent Change From Baseline in Body Weight (Primary Treatment Period) (Baseline, Week 72) / Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period) (Week 72)",
-      "研究人群": "Overweight / Obesity"
-    }
-  },
-  {
-    "id": "NCT03548935",
-    "title": "Semaglutide · 司美格鲁肽",
-    "group": "药物研发",
-    "sub": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity",
-    "url": "https://clinicaltrials.gov/study/NCT03548935",
-    "period": "2021-11-19",
-    "fields": {
-      "申办方": "Novo Nordisk A/S",
-      "阶段": "PHASE3",
-      "状态": "COMPLETED",
-      "入组人数": "1961",
-      "主要终点": "Change in Body Weight (%) (Baseline (week 0) to week 68) / Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no) (After week 68)",
-      "研究人群": "Metabolism and Nutrition Disorder / Overweight or Obesity"
-    }
-  },
-  {
-    "id": "LLY",
-    "title": "Eli Lilly",
-    "group": "企业研究",
-    "sub": "LLY · SEC EDGAR",
-    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm",
-    "period": "2025-12-31",
-    "fields": {
-      "年度营收": "65.18 十亿 USD",
-      "报告期间": "2025-01-01 — 2025-12-31",
-      "申报日期": "2026-02-12",
-      "表单": "10-K",
-      "XBRL 科目": "us-gaap:Revenues",
-      "原始金额": "65,179,000,000 USD",
-      "申报编号": "0000059478-26-000013"
-    }
-  },
-  {
-    "id": "NVO",
-    "title": "Novo Nordisk",
-    "group": "企业研究",
-    "sub": "NVO · SEC EDGAR",
-    "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm",
-    "period": "2025-12-31",
-    "fields": {
-      "年度营收": "309.06 十亿 DKK",
-      "报告期间": "2025-01-01 — 2025-12-31",
-      "申报日期": "2026-02-04",
-      "表单": "20-F",
-      "XBRL 科目": "ifrs-full:Revenue",
-      "原始金额": "309,064,000,000 DKK",
-      "申报编号": "0000353278-26-000012"
-    }
+      "资料来源": "CDC · National Diabetes Statistics Report",
+      "时间口径": "2023 年估计",
+      "糖尿病总人数": "4,010 万",
+      "占美国总人口": "12.0%",
+      "解读限制": "口径：已诊断与未诊断糖尿病合计，包括 1 型、2 型等；不是 2 型糖尿病单独患病数。；CDC 页面在 2026-11-02 更新；该统计来自页面最新摘要。"
+    },
+    "sources": [
+      {
+        "label": "CDC · National Diabetes Statistics Report",
+        "url": "https://www.cdc.gov/diabetes/php/data-research/index.html"
+      }
+    ]
   }
 ]

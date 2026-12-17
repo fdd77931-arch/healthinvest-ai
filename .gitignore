@@ -1,0 +1,9 @@
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
+.DS_Store
+__pycache__/
+.venv/
+.wrangler/

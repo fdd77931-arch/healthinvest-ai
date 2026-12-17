@@ -1,70 +1,1249 @@
 {
-  "LLY": [
+  "asOf": "2026-12-17",
+  "period": "FY2022–FY2025",
+  "unit": "million",
+  "companies": [
     {
-      "year": 2022,
-      "unit": "USD",
-      "sales": 28.5414,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/0000059478-25-000067-index.htm",
-      "profit": 6.2448,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/0000059478-25-000067-index.htm"
+      "companyId": "lilly",
+      "ticker": "LLY",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 28541.4,
+          "netIncome": 6244.8,
+          "rd": 7190.8,
+          "ocf": 7585.7,
+          "cash": 2067.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/0000059478-25-000067-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 34124.0,
+          "netIncome": 5240.0,
+          "rd": 9313.0,
+          "ocf": 4240.0,
+          "cash": 2818.6,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 45043.0,
+          "netIncome": 10590.0,
+          "rd": 10991.0,
+          "ocf": 8818.0,
+          "cash": 3268.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 65179.0,
+          "netIncome": 20640.0,
+          "rd": 13337.0,
+          "ocf": 16813.0,
+          "cash": 7268.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+        }
+      ]
     },
     {
-      "year": 2023,
-      "unit": "USD",
-      "sales": 34.124,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm",
-      "profit": 5.24,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+      "companyId": "novo",
+      "ticker": "NVO",
+      "currency": "DKK",
+      "unit": "百万DKK",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 176954.0,
+          "netIncome": 55525.0,
+          "rd": 24047.0,
+          "ocf": 78887.0,
+          "cash": 12653.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/353278/000162828025003920/0001628280-25-003920-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 232261.0,
+          "netIncome": 83683.0,
+          "rd": 32443.0,
+          "ocf": 108908.0,
+          "cash": 14392.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 290403.0,
+          "netIncome": 100988.0,
+          "rd": 48062.0,
+          "ocf": 120968.0,
+          "cash": 15655.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 309064.0,
+          "netIncome": 102434.0,
+          "rd": 52039.0,
+          "ocf": 119102.0,
+          "cash": 26464.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+        }
+      ]
     },
     {
-      "year": 2024,
-      "unit": "USD",
-      "sales": 45.043,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm",
-      "profit": 10.59,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+      "companyId": "amgen",
+      "ticker": "AMGN",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 26323.0,
+          "netIncome": 6552.0,
+          "rd": 4434.0,
+          "ocf": 9721.0,
+          "cash": 7629.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000010/0000318154-25-000010-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 28190.0,
+          "netIncome": 6717.0,
+          "rd": 4784.0,
+          "ocf": 8471.0,
+          "cash": 10944.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/0000318154-26-000010-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 33424.0,
+          "netIncome": 4090.0,
+          "rd": 5964.0,
+          "ocf": 11490.0,
+          "cash": 11973.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/0000318154-26-000010-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 36751.0,
+          "netIncome": 7711.0,
+          "rd": 7272.0,
+          "ocf": 9958.0,
+          "cash": 9129.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/0000318154-26-000010-index.htm"
+        }
+      ]
     },
     {
-      "year": 2025,
-      "unit": "USD",
-      "sales": 65.179,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm",
-      "profit": 20.64,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
-    }
-  ],
-  "NVO": [
-    {
-      "year": 2022,
-      "unit": "DKK",
-      "sales": 176.954,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/353278/000162828025003920/0001628280-25-003920-index.htm",
-      "profit": 55.525,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/353278/000162828025003920/0001628280-25-003920-index.htm"
+      "companyId": "pfizer",
+      "ticker": "PFE",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 101175.0,
+          "netIncome": 31372.0,
+          "rd": 11428.0,
+          "ocf": 29267.0,
+          "cash": 416.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/0000078003-25-000054-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 59553.0,
+          "netIncome": 2119.0,
+          "rd": 10679.0,
+          "ocf": 8700.0,
+          "cash": 2853.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 63627.0,
+          "netIncome": 8031.0,
+          "rd": 10822.0,
+          "ocf": 12744.0,
+          "cash": 1043.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 62579.0,
+          "netIncome": 7771.0,
+          "rd": 10437.0,
+          "ocf": 11704.0,
+          "cash": 1142.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm"
+        }
+      ]
     },
     {
-      "year": 2023,
-      "unit": "DKK",
-      "sales": 232.261,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm",
-      "profit": 83.683,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+      "companyId": "astrazeneca",
+      "ticker": "AZN",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000901832.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 44351.0,
+          "netIncome": 3293.0,
+          "rd": 9762.0,
+          "ocf": 9808.0,
+          "cash": 6166.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014750/0001104659-25-014750-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 45811.0,
+          "netIncome": 5961.0,
+          "rd": 10935.0,
+          "ocf": 10345.0,
+          "cash": 5840.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/0001104659-26-019130-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 54073.0,
+          "netIncome": 7041.0,
+          "rd": 13583.0,
+          "ocf": 11861.0,
+          "cash": 5488.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/0001104659-26-019130-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 58739.0,
+          "netIncome": 10233.0,
+          "rd": 14232.0,
+          "ocf": 14575.0,
+          "cash": 5711.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/0001104659-26-019130-index.htm"
+        }
+      ]
     },
     {
-      "year": 2024,
-      "unit": "DKK",
-      "sales": 290.403,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm",
-      "profit": 100.988,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+      "companyId": "merck",
+      "ticker": "MRK",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 59283.0,
+          "netIncome": 14519.0,
+          "rd": 13548.0,
+          "ocf": 19095.0,
+          "cash": 12694.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/0001628280-25-007732-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 60115.0,
+          "netIncome": 365.0,
+          "rd": 30531.0,
+          "ocf": 13006.0,
+          "cash": 6841.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/0000310158-26-000063-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 64168.0,
+          "netIncome": 17117.0,
+          "rd": 17938.0,
+          "ocf": 21468.0,
+          "cash": 13242.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/0000310158-26-000063-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 65011.0,
+          "netIncome": 18254.0,
+          "rd": 15789.0,
+          "ocf": 16472.0,
+          "cash": 14565.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/0000310158-26-000063-index.htm"
+        }
+      ]
     },
     {
-      "year": 2025,
-      "unit": "DKK",
-      "sales": 309.064,
-      "salesUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm",
-      "profit": 102.434,
-      "profitUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/0000353278-26-000012-index.htm"
+      "companyId": "regeneron",
+      "ticker": "REGN",
+      "currency": "USD",
+      "unit": "百万USD",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000872589.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 12172.9,
+          "netIncome": 4338.4,
+          "rd": 3592.5,
+          "ocf": 5014.9,
+          "cash": 3105.9,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/872589/000180422025000011/0001804220-25-000011-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 13117.2,
+          "netIncome": 3953.6,
+          "rd": 4439.0,
+          "ocf": 4594.0,
+          "cash": 2730.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/0000872589-26-000008-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 14202.0,
+          "netIncome": 4412.6,
+          "rd": 5132.0,
+          "ocf": 4420.5,
+          "cash": 2488.2,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/0000872589-26-000008-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 14342.9,
+          "netIncome": 4504.9,
+          "rd": 5850.2,
+          "ocf": 4978.9,
+          "cash": 3118.1,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/0000872589-26-000008-index.htm"
+        }
+      ]
+    },
+    {
+      "companyId": "sanofi",
+      "ticker": "SNY",
+      "currency": "EUR",
+      "unit": "百万EUR",
+      "basis": "SEC XBRL companyfacts · 10-K/20-F 年度合并口径",
+      "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 40561.0,
+          "netIncome": 8484.0,
+          "rd": 6501.0,
+          "ocf": 10526.0,
+          "cash": 12736.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000112140425000010/0001121404-25-000010-index.htm"
+        },
+        {
+          "year": 2023,
+          "revenue": 41618.0,
+          "netIncome": 5436.0,
+          "rd": 6507.0,
+          "ocf": 10258.0,
+          "cash": 8710.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/0001628280-26-008403-index.htm"
+        },
+        {
+          "year": 2024,
+          "revenue": 44286.0,
+          "netIncome": 5618.0,
+          "rd": 7394.0,
+          "ocf": 9081.0,
+          "cash": 7441.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/0001628280-26-008403-index.htm"
+        },
+        {
+          "year": 2025,
+          "revenue": 46716.0,
+          "netIncome": 7851.0,
+          "rd": 7842.0,
+          "ocf": 10750.0,
+          "cash": 7657.0,
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/0001628280-26-008403-index.htm"
+        }
+      ]
+    },
+    {
+      "companyId": "hengrui",
+      "ticker": "600276",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sh600276",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 21275.3,
+          "netIncome": 3906.4,
+          "rd": 4886.6,
+          "ocf": 1265.3,
+          "cash": 15110.7,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600276"
+        },
+        {
+          "year": 2023,
+          "revenue": 22819.8,
+          "netIncome": 4302.4,
+          "rd": 4953.9,
+          "ocf": 7643.7,
+          "cash": 20746.1,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600276"
+        },
+        {
+          "year": 2024,
+          "revenue": 27984.6,
+          "netIncome": 6336.5,
+          "rd": 6582.9,
+          "ocf": 7422.8,
+          "cash": 24815.9,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600276"
+        },
+        {
+          "year": 2025,
+          "revenue": 31629.4,
+          "netIncome": 7711.1,
+          "rd": 6961.2,
+          "ocf": 11235.4,
+          "cash": 40955.5,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600276"
+        }
+      ]
+    },
+    {
+      "companyId": "huadong",
+      "ticker": "000963",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sz000963",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 37714.6,
+          "netIncome": 2499.2,
+          "rd": 1016.0,
+          "ocf": 2381.9,
+          "cash": 3996.3,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=000963"
+        },
+        {
+          "year": 2023,
+          "revenue": 40623.8,
+          "netIncome": 2838.9,
+          "rd": 1270.8,
+          "ocf": 3929.2,
+          "cash": 4663.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=000963"
+        },
+        {
+          "year": 2024,
+          "revenue": 41905.7,
+          "netIncome": 3512.1,
+          "rd": 1425.7,
+          "ocf": 3748.9,
+          "cash": 5276.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=000963"
+        },
+        {
+          "year": 2025,
+          "revenue": 43612.0,
+          "netIncome": 3414.3,
+          "rd": 1753.1,
+          "ocf": 4245.6,
+          "cash": 4978.1,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=000963"
+        }
+      ]
+    },
+    {
+      "companyId": "ganlee",
+      "ticker": "603087",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sh603087",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 1712.3,
+          "netIncome": -439.5,
+          "rd": 562.5,
+          "ocf": 296.7,
+          "cash": 2890.3,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=603087"
+        },
+        {
+          "year": 2023,
+          "revenue": 2608.0,
+          "netIncome": 340.1,
+          "rd": 501.0,
+          "ocf": 109.5,
+          "cash": 2442.7,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=603087"
+        },
+        {
+          "year": 2024,
+          "revenue": 3045.3,
+          "netIncome": 614.7,
+          "rd": 541.0,
+          "ocf": 537.3,
+          "cash": 902.8,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=603087"
+        },
+        {
+          "year": 2025,
+          "revenue": 4052.1,
+          "netIncome": 1143.6,
+          "rd": 647.0,
+          "ocf": 784.3,
+          "cash": 2088.3,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=603087"
+        }
+      ]
+    },
+    {
+      "companyId": "tonghua",
+      "ticker": "600867",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sh600867",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 2778.5,
+          "netIncome": 1581.9,
+          "rd": 146.7,
+          "ocf": 863.1,
+          "cash": 788.1,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600867"
+        },
+        {
+          "year": 2023,
+          "revenue": 3075.4,
+          "netIncome": 1167.8,
+          "rd": 105.0,
+          "ocf": 861.5,
+          "cash": 1104.2,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600867"
+        },
+        {
+          "year": 2024,
+          "revenue": 2009.6,
+          "netIncome": -42.0,
+          "rd": 99.3,
+          "ocf": 462.3,
+          "cash": 590.2,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600867"
+        },
+        {
+          "year": 2025,
+          "revenue": 2947.2,
+          "netIncome": 1219.1,
+          "rd": 167.1,
+          "ocf": 689.2,
+          "cash": 1467.6,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=600867"
+        }
+      ]
+    },
+    {
+      "companyId": "borui",
+      "ticker": "688166",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sh688166",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 1017.3,
+          "netIncome": 239.6,
+          "rd": 207.0,
+          "ocf": 311.3,
+          "cash": 1180.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688166"
+        },
+        {
+          "year": 2023,
+          "revenue": 1179.5,
+          "netIncome": 202.5,
+          "rd": 248.6,
+          "ocf": 194.8,
+          "cash": 998.0,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688166"
+        },
+        {
+          "year": 2024,
+          "revenue": 1282.6,
+          "netIncome": 189.2,
+          "rd": 297.5,
+          "ocf": 245.6,
+          "cash": 765.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688166"
+        },
+        {
+          "year": 2025,
+          "revenue": 1223.6,
+          "netIncome": 54.5,
+          "rd": 304.9,
+          "ocf": 325.2,
+          "cash": 961.1,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688166"
+        }
+      ]
+    },
+    {
+      "companyId": "rayvent",
+      "ticker": "002317",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sz002317",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 2676.2,
+          "netIncome": 322.1,
+          "rd": 156.6,
+          "ocf": 63.1,
+          "cash": 927.7,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=002317"
+        },
+        {
+          "year": 2023,
+          "revenue": 2610.6,
+          "netIncome": 263.3,
+          "rd": 127.4,
+          "ocf": 190.6,
+          "cash": 1252.0,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=002317"
+        },
+        {
+          "year": 2024,
+          "revenue": 2467.4,
+          "netIncome": -299.2,
+          "rd": 111.2,
+          "ocf": 337.8,
+          "cash": 1399.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=002317"
+        },
+        {
+          "year": 2025,
+          "revenue": 2522.7,
+          "netIncome": 275.8,
+          "rd": 91.0,
+          "ocf": 305.2,
+          "cash": 985.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=002317"
+        }
+      ]
+    },
+    {
+      "companyId": "changshan",
+      "ticker": "300255",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sz300255",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 2336.2,
+          "netIncome": 17.5,
+          "rd": 145.0,
+          "ocf": 3.1,
+          "cash": 797.8,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300255"
+        },
+        {
+          "year": 2023,
+          "revenue": 1410.4,
+          "netIncome": -1240.2,
+          "rd": 158.8,
+          "ocf": 33.7,
+          "cash": 230.9,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300255"
+        },
+        {
+          "year": 2024,
+          "revenue": 1030.8,
+          "netIncome": -249.5,
+          "rd": 47.2,
+          "ocf": 56.2,
+          "cash": 236.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300255"
+        },
+        {
+          "year": 2025,
+          "revenue": 875.1,
+          "netIncome": -357.9,
+          "rd": 34.1,
+          "ocf": 55.7,
+          "cash": 128.0,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300255"
+        }
+      ]
+    },
+    {
+      "companyId": "hybio",
+      "ticker": "300199",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sz300199",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 704.3,
+          "netIncome": -370.6,
+          "rd": 158.7,
+          "ocf": 15.8,
+          "cash": 106.3,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300199"
+        },
+        {
+          "year": 2023,
+          "revenue": 431.4,
+          "netIncome": -513.9,
+          "rd": 161.5,
+          "ocf": -3.5,
+          "cash": 344.0,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300199"
+        },
+        {
+          "year": 2024,
+          "revenue": 590.2,
+          "netIncome": -173.7,
+          "rd": 88.0,
+          "ocf": 164.7,
+          "cash": 94.9,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300199"
+        },
+        {
+          "year": 2025,
+          "revenue": 966.4,
+          "netIncome": 36.6,
+          "rd": 126.9,
+          "ocf": 233.9,
+          "cash": 100.7,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300199"
+        }
+      ]
+    },
+    {
+      "companyId": "chipscreen",
+      "ticker": "688321",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "A股年度报告聚合（新浪财经利润表/资产负债表、东方财富财务摘要）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=sh688321",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 529.9,
+          "netIncome": 17.5,
+          "rd": 163.7,
+          "ocf": 43.3,
+          "cash": 508.6,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688321"
+        },
+        {
+          "year": 2023,
+          "revenue": 523.7,
+          "netIncome": 88.8,
+          "rd": 270.4,
+          "ocf": -157.3,
+          "cash": 375.4,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688321"
+        },
+        {
+          "year": 2024,
+          "revenue": 657.9,
+          "netIncome": -114.6,
+          "rd": 213.5,
+          "ocf": 76.1,
+          "cash": 375.2,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688321"
+        },
+        {
+          "year": 2025,
+          "revenue": 910.1,
+          "netIncome": 51.0,
+          "rd": 221.6,
+          "ocf": 97.0,
+          "cash": 347.6,
+          "filingUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688321"
+        }
+      ]
+    },
+    {
+      "companyId": "innovent",
+      "ticker": "01801.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=01801",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 4556.4,
+          "netIncome": -2179.3,
+          "rd": 2871.2,
+          "ocf": -1918.8,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01801"
+        },
+        {
+          "year": 2023,
+          "revenue": 6206.1,
+          "netIncome": -1027.9,
+          "rd": 2227.6,
+          "ocf": 147.8,
+          "cash": 10052.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01801"
+        },
+        {
+          "year": 2024,
+          "revenue": 9421.9,
+          "netIncome": -94.6,
+          "rd": 2681.1,
+          "ocf": 1287.0,
+          "cash": 7508.2,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01801"
+        },
+        {
+          "year": 2025,
+          "revenue": 13041.5,
+          "netIncome": 813.6,
+          "rd": 2624.2,
+          "ocf": 10001.0,
+          "cash": 17344.7,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01801"
+        }
+      ]
+    },
+    {
+      "companyId": "hansoh",
+      "ticker": "03692.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=03692",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 9382.4,
+          "netIncome": 2583.7,
+          "rd": 1693.3,
+          "ocf": 2741.2,
+          "cash": 17615.3,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03692"
+        },
+        {
+          "year": 2023,
+          "revenue": 10103.8,
+          "netIncome": 3277.5,
+          "rd": 2097.0,
+          "ocf": 3116.5,
+          "cash": 22434.7,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03692"
+        },
+        {
+          "year": 2024,
+          "revenue": 12260.8,
+          "netIncome": 4371.8,
+          "rd": 2701.7,
+          "ocf": 3862.4,
+          "cash": 22621.6,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03692"
+        },
+        {
+          "year": 2025,
+          "revenue": 15028.3,
+          "netIncome": 5555.5,
+          "rd": 3358.0,
+          "ocf": 6738.2,
+          "cash": 31548.7,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03692"
+        }
+      ]
+    },
+    {
+      "companyId": "cspc",
+      "ticker": "01093.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=01093",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 30936.9,
+          "netIncome": 6091.4,
+          "rd": 3986.5,
+          "ocf": 7627.1,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01093"
+        },
+        {
+          "year": 2023,
+          "revenue": 31450.1,
+          "netIncome": 5873.3,
+          "rd": 4830.4,
+          "ocf": 4178.8,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01093"
+        },
+        {
+          "year": 2024,
+          "revenue": 29009.3,
+          "netIncome": 4328.0,
+          "rd": 5190.7,
+          "ocf": 4534.7,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01093"
+        },
+        {
+          "year": 2025,
+          "revenue": 26006.0,
+          "netIncome": 3882.1,
+          "rd": 5808.7,
+          "ocf": 5831.6,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01093"
+        }
+      ]
+    },
+    {
+      "companyId": "united",
+      "ticker": "03933.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=03933",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 11334.3,
+          "netIncome": 1581.1,
+          "rd": null,
+          "ocf": 2030.5,
+          "cash": 4743.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03933"
+        },
+        {
+          "year": 2023,
+          "revenue": 13739.9,
+          "netIncome": 2701.3,
+          "rd": 757.2,
+          "ocf": 2439.4,
+          "cash": 4262.0,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03933"
+        },
+        {
+          "year": 2024,
+          "revenue": 13758.9,
+          "netIncome": 2659.7,
+          "rd": 890.8,
+          "ocf": 3199.3,
+          "cash": 6329.8,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03933"
+        },
+        {
+          "year": 2025,
+          "revenue": 13210.6,
+          "netIncome": 2085.9,
+          "rd": 921.0,
+          "ocf": 3749.8,
+          "cash": 10606.4,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=03933"
+        }
+      ]
+    },
+    {
+      "companyId": "jiuyuan",
+      "ticker": "02566.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=02566",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 1125.4,
+          "netIncome": 59.9,
+          "rd": 158.3,
+          "ocf": 22.6,
+          "cash": 71.5,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02566"
+        },
+        {
+          "year": 2023,
+          "revenue": 1287.4,
+          "netIncome": 119.8,
+          "rd": 127.8,
+          "ocf": 135.8,
+          "cash": 93.2,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02566"
+        },
+        {
+          "year": 2024,
+          "revenue": 1369.2,
+          "netIncome": 138.6,
+          "rd": 108.9,
+          "ocf": 94.8,
+          "cash": 537.6,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02566"
+        },
+        {
+          "year": 2025,
+          "revenue": 1306.3,
+          "netIncome": 138.4,
+          "rd": 123.7,
+          "ocf": 254.8,
+          "cash": 348.7,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02566"
+        }
+      ]
+    },
+    {
+      "companyId": "pegbio",
+      "ticker": "02565.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=02565",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": null,
+          "netIncome": -306.4,
+          "rd": 280.3,
+          "ocf": -171.4,
+          "cash": 60.3,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02565"
+        },
+        {
+          "year": 2023,
+          "revenue": null,
+          "netIncome": -279.0,
+          "rd": 236.7,
+          "ocf": -233.3,
+          "cash": 77.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02565"
+        },
+        {
+          "year": 2024,
+          "revenue": null,
+          "netIncome": -283.2,
+          "rd": 95.4,
+          "ocf": -183.4,
+          "cash": 28.4,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02565"
+        },
+        {
+          "year": 2025,
+          "revenue": null,
+          "netIncome": -208.4,
+          "rd": 50.4,
+          "ocf": -151.9,
+          "cash": 467.5,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02565"
+        }
+      ]
+    },
+    {
+      "companyId": "innogen",
+      "ticker": "02591.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=02591",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": null,
+          "netIncome": -300.6,
+          "rd": 266.6,
+          "ocf": -190.7,
+          "cash": 127.0,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02591"
+        },
+        {
+          "year": 2023,
+          "revenue": null,
+          "netIncome": -733.4,
+          "rd": 492.1,
+          "ocf": -164.6,
+          "cash": 157.6,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02591"
+        },
+        {
+          "year": 2024,
+          "revenue": null,
+          "netIncome": -174.7,
+          "rd": 102.5,
+          "ocf": -162.6,
+          "cash": 526.5,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02591"
+        },
+        {
+          "year": 2025,
+          "revenue": 131.5,
+          "netIncome": -341.4,
+          "rd": 205.8,
+          "ocf": -295.5,
+          "cash": 969.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02591"
+        }
+      ]
+    },
+    {
+      "companyId": "ascletis",
+      "ticker": "01672.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=01672",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 54.1,
+          "netIncome": -314.8,
+          "rd": 267.1,
+          "ocf": -202.5,
+          "cash": 403.8,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01672"
+        },
+        {
+          "year": 2023,
+          "revenue": 56.6,
+          "netIncome": -144.7,
+          "rd": 216.8,
+          "ocf": -223.8,
+          "cash": 330.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01672"
+        },
+        {
+          "year": 2024,
+          "revenue": 1.3,
+          "netIncome": -300.9,
+          "rd": 302.4,
+          "ocf": -341.6,
+          "cash": 864.3,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01672"
+        },
+        {
+          "year": 2025,
+          "revenue": 2.0,
+          "netIncome": -359.9,
+          "rd": 409.1,
+          "ocf": -416.8,
+          "cash": 1443.5,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=01672"
+        }
+      ]
+    },
+    {
+      "companyId": "laekna",
+      "ticker": "02105.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=02105",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": null,
+          "netIncome": -781.6,
+          "rd": 313.4,
+          "ocf": -306.3,
+          "cash": 323.1,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02105"
+        },
+        {
+          "year": 2023,
+          "revenue": null,
+          "netIncome": -368.8,
+          "rd": 230.5,
+          "ocf": -295.6,
+          "cash": 440.8,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02105"
+        },
+        {
+          "year": 2024,
+          "revenue": null,
+          "netIncome": -254.3,
+          "rd": 215.1,
+          "ocf": -278.3,
+          "cash": 636.4,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02105"
+        },
+        {
+          "year": 2025,
+          "revenue": 106.7,
+          "netIncome": -229.3,
+          "rd": 249.9,
+          "ocf": -92.8,
+          "cash": 1243.2,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02105"
+        }
+      ]
+    },
+    {
+      "companyId": "huamedicine",
+      "ticker": "02552.HK",
+      "currency": "CNY",
+      "unit": "百万元 CNY",
+      "basis": "港股年度报告聚合（东方财富港股财务指标、利润表、现金流量表、资产负债表）",
+      "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HKF10/NewFinancialAnalysis/index?type=web&code=02552",
+      "years": [
+        {
+          "year": 2022,
+          "revenue": 17.6,
+          "netIncome": -203.5,
+          "rd": 129.5,
+          "ocf": -230.1,
+          "cash": null,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02552"
+        },
+        {
+          "year": 2023,
+          "revenue": 76.6,
+          "netIncome": -211.2,
+          "rd": 171.5,
+          "ocf": 889.4,
+          "cash": 1460.8,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02552"
+        },
+        {
+          "year": 2024,
+          "revenue": 255.9,
+          "netIncome": -250.1,
+          "rd": 215.1,
+          "ocf": -418.0,
+          "cash": 1139.8,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02552"
+        },
+        {
+          "year": 2025,
+          "revenue": 492.9,
+          "netIncome": 1106.4,
+          "rd": 145.3,
+          "ocf": -52.1,
+          "cash": 1092.3,
+          "filingUrl": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&stockCode=02552"
+        }
+      ]
     }
   ]
 }
