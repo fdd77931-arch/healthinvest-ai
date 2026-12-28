@@ -4,12 +4,13 @@ import Research from './research'
 import PipelineExplorer from './pipeline-explorer'
 import CompanyExplorer from './company-explorer'
 import FinancialAnalysis from './financial-analysis'
+import MultiCompare from './multi-compare'
 import DiseaseExplorer from './disease-explorer'
 import { records, companies, assets, diseases, financials, legacyIds, stageCounts, mechanismClasses, financeById } from './data'
 import type { ResearchRecord } from './types'
 
-const pages = ['市场总览', '疾病研究', '药物研发', '投资分析', '企业样本库', 'AI 研究工作区', '研究资料库']
-const routes = ['overview', 'diseases', 'pipeline', 'companies', 'industry', 'research', 'library']
+const pages = ['市场总览', '疾病研究', '药物研发', '投资分析', '多家对比', '企业样本库', 'AI 研究工作区', '研究资料库']
+const routes = ['overview', 'diseases', 'pipeline', 'companies', 'compare', 'industry', 'research', 'library']
 const groups = ['全部', '企业样本', '药物研发', '疾病研究', '医学文献']
 type Draft = { id: string; title: string; text: string }
 
@@ -106,15 +107,16 @@ export default function Terminal() {
           {page === 1 && <DiseaseExplorer open={setSelected} />}
           {page === 2 && <><div className="page-intro"><small>DRUG DEVELOPMENT</small><h1>药物研发</h1></div><PipelineExplorer open={setSelected} /></>}
           {page === 3 && <FinancialAnalysis />}
-          {page === 4 && <CompanyExplorer open={setSelected} />}
-          {page === 5 && <>
+          {page === 4 && <MultiCompare />}
+          {page === 5 && <CompanyExplorer open={setSelected} />}
+          {page === 6 && <>
             <div className="page-intro"><small>SOURCE-GROUNDED ANALYSIS</small><h1>AI 研究工作区</h1></div>
             {validSaved.length > 12 && <p className="note warn">已收藏 {validSaved.length} 条，但单次研究请求最多发送 12 条；当前使用最早收藏的 12 条。</p>}
             <Research ids={researchIds} insert={addToDraft} />
             <section className="panel"><h2>研究草稿</h2><p>可把 AI 回答或资料库中的收藏来源插入草稿，保存到本机继续编辑。</p><input aria-label="草稿标题" placeholder="研究问题或标题" value={edit.title} onChange={e => setEdit({ ...edit, title: e.target.value })} /><textarea aria-label="研究笔记" placeholder="记录研究假设、证据和局限…" value={edit.text} onChange={e => setEdit({ ...edit, text: e.target.value })} /><div className="button-row"><button disabled={!validSaved.length} onClick={() => addToDraft(data.filter(x => validSaved.includes(x.id)).map(x => x.title + ' · ' + x.period + '\n' + x.url).join('\n'))}>插入收藏来源</button><button disabled={!edit.title.trim() || !edit.text.trim()} onClick={persist}>保存草稿</button><button onClick={() => { setEdit({ id: '', title: '', text: '' }); setNotice('已打开空白草稿') }}>新建草稿</button></div></section>
             <section className="panel"><h2>我的草稿</h2>{notes.length ? notes.map(n => <button className="draft-link" key={n.id} onClick={() => { setEdit(n); location.hash = 'research' }}>{n.title} ↗</button>) : <p>研究工作区保存的草稿会出现在这里。</p>}</section>
           </>}
-          {page === 6 && <>
+          {page === 7 && <>
             <div className="section-head"><div><small>RESEARCH RECORDS</small><h2>研究资料库</h2></div><span className="counter">{data.length} 条</span></div>
             <p className="lede">这里汇总结构化企业、管线、疾病快照和 PubMed 题录。点击任一记录查看字段与原始链接；收藏记录后，可把它们作为 AI 研究问题的证据范围。收藏最多选取前 12 条进入单次 AI 请求。</p>
             <div className="filterbar"><label>记录类型<select value={libGroup} onChange={e => setLibGroup(e.target.value)}>{groups.map(g => <option key={g}>{g}</option>)}</select></label><button aria-pressed={onlySaved} onClick={() => setOnlySaved(x => !x)}>{onlySaved ? '只看已收藏 ✓' : '只看已收藏'}</button><span className="tiny">{sourceStatus}</span></div>
